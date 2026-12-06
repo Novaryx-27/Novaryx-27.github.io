@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CraftZone : astuces, construction, redstone et PVP sur Minecraft Bedrock.">
+    <title>CraftZone | Minecraft Bedrock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#accueil" class="logo">CRAFT<span>ZONE</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+        ☰
+    </button>
+
+    <nav class="nav" id="nav">
+        <a href="#accueil">Accueil</a>
+        <a href="#astuces">Astuces</a>
+        <a href="#construction">Construction</a>
+        <a href="#redstone">Redstone</a>
+        <a href="#pvp">PVP</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <span class="eyebrow">MINECRAFT BEDROCK</span>
+            <h1>DOMINE TON<br><span>MONDE.</span></h1>
+            <p>Découvre des astuces, améliore tes constructions et deviens meilleur sur Minecraft Bedrock.</p>
+            <a href="#astuces" class="btn">EXPLORER CRAFTZONE <span>→</span></a>
+        </div>
+        <div class="hero-decoration">
+            <div class="cube">C</div>
+            <span class="glow glow-one"></span>
+            <span class="glow glow-two"></span>
+        </div>
+    </section>
+
+    <section class="intro section">
+        <span class="eyebrow">BIENVENUE SUR CRAFTZONE</span>
+        <h2>TON UNIVERS <span>MINECRAFT</span></h2>
+        <p>Tout ce qu'il te faut pour progresser sur Minecraft Bedrock, au même endroit.</p>
+    </section>
+
+    <section class="categories section">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">EXPLORE</span>
+                <h2>NOS <span>UNIVERS</span></h2>
+            </div>
+        </div>
+
+        <div class="cards">
+            <a href="#pvp" class="category-card">
+                <span class="card-icon">⚔️</span>
+                <h3>PVP</h3>
+                <p>Améliore tes techniques de combat.</p>
+                <span class="card-link">DÉCOUVRIR →</span>
+            </a>
+
+            <a href="#construction" class="category-card">
+                <span class="card-icon">🏗️</span>
+                <h3>CONSTRUCTION</h3>
+                <p>Construis des bâtiments impressionnants.</p>
+                <span class="card-link">DÉCOUVRIR →</span>
+            </a>
+
+            <a href="#redstone" class="category-card">
+                <span class="card-icon">🔴</span>
+                <h3>REDSTONE</h3>
+                <p>Apprends à créer des mécanismes.</p>
+                <span class="card-link">DÉCOUVRIR →</span>
+            </a>
+
+            <a href="#survie" class="category-card">
+                <span class="card-icon">🌲</span>
+                <h3>SURVIE</h3>
+                <p>Deviens autonome dans ton monde.</p>
+                <span class="card-link">DÉCOUVRIR →</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="tips-section section" id="astuces">
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">APPRENDS ET PROGRESSE</span>
+                <h2>DERNIÈRES <span>ASTUCES</span></h2>
+            </div>
+        </div>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input type="search" id="searchInput" placeholder="Rechercher une astuce...">
+        </div>
+
+        <div class="tips-grid" id="tipsGrid">
+
+            <article class="tip-card" data-search="survie débuter bois abri">
+                <span class="tag">SURVIE</span>
+                <h3>Bien débuter en survie</h3>
+                <p>Les premières étapes pour commencer une partie tranquillement.</p>
+                <ul>
+                    <li>Récupère du bois.</li>
+                    <li>Fabrique une table de craft.</li>
+                    <li>Prépare un abri pour la nuit.</li>
+                </ul>
+            </article>
+
+            <article class="tip-card" data-search="construction maison matériaux fenêtres">
+                <span class="tag">CONSTRUCTION</span>
+                <h3>Améliorer tes maisons</h3>
+                <p>Donne plus de détails et de relief à tes constructions.</p>
+                <ul>
+                    <li>Mélange plusieurs matériaux.</li>
+                    <li>Ajoute des fenêtres.</li>
+                    <li>Utilise des escaliers et des dalles.</li>
+                </ul>
+            </article>
+
+            <article class="tip-card" data-search="redstone mécanisme levier bouton">
+                <span class="tag">REDSTONE</span>
+                <h3>Découvrir la redstone</h3>
+                <p>Comprends les bases des circuits et mécanismes.</p>
+                <ul>
+                    <li>Teste les leviers.</li>
+                    <li>Découvre les répéteurs.</li>
+                    <li>Commence par un circuit simple.</li>
+                </ul>
+            </article>
+
+            <article class="tip-card" data-search="pvp combat déplacement précision">
+                <span class="tag">PVP</span>
+                <h3>Progresser en PVP</h3>
+                <p>Travaille tes réflexes et tes déplacements.</p>
+                <ul>
+                    <li>Reste toujours en mouvement.</li>
+                    <li>Anticipe les actions adverses.</li>
+                    <li>Entraîne ta précision.</li>
+                </ul>
+            </article>
+
+        </div>
+        <p class="no-results" id="noResults">Aucune astuce trouvée.</p>
+    </section>
+
+    <section class="topic-section section" id="construction">
+        <span class="eyebrow">BÂTIS TON UNIVERS</span>
+        <h2>ESPACE <span>CONSTRUCTION</span></h2>
+        <p>Quelques conseils pour donner du style à tes créations sur Minecraft Bedrock.</p>
+
+        <div class="detail-grid">
+            <article class="detail-card">
+                <span>01</span>
+                <h3>Varie les matériaux</h3>
+                <p>Associe plusieurs blocs qui vont bien ensemble pour éviter les murs trop uniformes.</p>
+            </article>
+            <article class="detail-card">
+                <span>02</span>
+                <h3>Travaille le relief</h3>
+                <p>Ajoute des escaliers, des dalles et des piliers pour donner du volume à tes bâtiments.</p>
+            </article>
+            <article class="detail-card">
+                <span>03</span>
+                <h3>Soigne les détails</h3>
+                <p>Ajoute des lanternes, des plantes et des chemins autour de tes constructions.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="topic-section section" id="redstone">
+        <span class="eyebrow">CRÉE TES MÉCANISMES</span>
+        <h2>ESPACE <span>REDSTONE</span></h2>
+        <p>Découvre les composants essentiels pour comprendre les mécanismes.</p>
+
+        <div class="detail-grid">
+            <article class="detail-card">
+                <span>01</span>
+                <h3>La poudre de redstone</h3>
+                <p>Elle permet de transmettre un signal entre différents composants.</p>
+            </article>
+            <article class="detail-card">
+                <span>02</span>
+                <h3>Les leviers et boutons</h3>
+                <p>Ils permettent d'activer ou de désactiver un mécanisme.</p>
+            </article>
+            <article class="detail-card">
+                <span>03</span>
+                <h3>Les répéteurs</h3>
+                <p>Ils permettent notamment de prolonger et de retarder un signal.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="topic-section pvp-section section" id="pvp">
+        <span class="eyebrow">PRÉPARE-TOI AU COMBAT</span>
+        <h2>ESPACE <span>PVP</span></h2>
+        <p>Améliore tes techniques de combat sur Minecraft Bedrock.</p>
+
+        <div class="detail-grid">
+            <article class="detail-card">
+                <span>01</span>
+                <h3>Travaille tes déplacements</h3>
+                <p>Apprends à bouger efficacement pour éviter les attaques et garder le contrôle du combat.</p>
+            </article>
+            <article class="detail-card">
+                <span>02</span>
+                <h3>Maîtrise ton timing</h3>
+                <p>Apprends à choisir le bon moment pour attaquer et défendre.</p>
+            </article>
+            <article class="detail-card">
+                <span>03</span>
+                <h3>Entraîne ta précision</h3>
+                <p>Travaille ta visée et apprends à anticiper les mouvements adverses.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="topic-section survival-section section" id="survie">
+        <span class="eyebrow">SURVIS ET EXPLORE</span>
+        <h2>ESPACE <span>SURVIE</span></h2>
+        <p>Prépare ton aventure et apprends à mieux gérer tes ressources.</p>
+
+        <div class="detail-grid">
+            <article class="detail-card">
+                <span>01</span>
+                <h3>Gère tes ressources</h3>
+                <p>Garde du bois, de la nourriture et des matériaux utiles dans tes coffres.</p>
+            </article>
+            <article class="detail-card">
+                <span>02</span>
+                <h3>Prépare ton équipement</h3>
+                <p>Fabrique une armure et des outils adaptés à tes explorations.</p>
+            </article>
+            <article class="detail-card">
+                <span>03</span>
+                <h3>Explore intelligemment</h3>
+                <p>Prépare ton inventaire avant de partir découvrir de nouveaux endroits.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="call-to-action section">
+        <span class="eyebrow">TON AVENTURE COMMENCE ICI</span>
+        <h2>PRÊT À <span>PROGRESSER ?</span></h2>
+        <p>Explore les différentes rubriques et développe tes compétences sur Minecraft Bedrock.</p>
+        <a href="#accueil" class="btn">RETOURNER EN HAUT ↑</a>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="#accueil" class="logo">CRAFT<span>ZONE</span></a>
+    <p>Ton univers Minecraft Bedrock.</p>
+    <p class="footer-bottom">© <span id="year">2026</span> CraftZone. Site non officiel, sans affiliation avec Mojang ou Microsoft.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
