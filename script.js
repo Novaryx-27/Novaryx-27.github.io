@@ -1,51 +1,111 @@
 
-// MENU POUR TELEPHONE
-const menuToggle = document.getElementById("menuToggle");
-const nav = document.getElementById("nav");
+const menuToggle = document.getElementById("menu-toggle");
+const navigation = document.getElementById("navigation");
+const searchInput = document.getElementById("search-input");
+const guideCards = document.querySelectorAll(".guide-card");
+const filterButtons = document.querySelectorAll(".filter-button");
+const emptyMessage = document.getElementById("empty-message");
+const backToTop = document.getElementById("back-to-top");
 
+let activeFilter = "all";
+
+const categories = [
+  "pvp",
+  "construction",
+  "redstone",
+  "survie"
+];
+
+// Menu mobile
 menuToggle.addEventListener("click", () => {
-    nav.classList.toggle("open");
-
-    menuToggle.textContent = nav.classList.contains("open") ? "✕" : "☰";
+  const isOpen = navigation.classList.toggle("active");
+  menuToggle.textContent = isOpen ? "✕" : "☰";
 });
 
-// FERMER LE MENU APRÈS UN CLIC
-const navLinks = document.querySelectorAll(".nav a");
+// Fermer le menu
+navigation.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navigation.classList.remove("active");
+    menuToggle.textContent = "☰";
+  });
+});
 
-navLinks.forEach(link => {
-    link.addEventListener("click", () => {
-        nav.classList.remove("open");
-        menuToggle.textContent = "☰";
+// Recherche et filtres
+function filterGuides() {
+  const query = searchInput.value.toLowerCase().trim();
+  let visibleCount = 0;
+
+  guideCards.forEach(card => {
+    const category = card.dataset.category;
+    const searchableText =
+      (card.textContent + " " + card.dataset.search).toLowerCase();
+
+    const matchesSearch = searchableText.includes(query);
+    const matchesCategory =
+      activeFilter === "all" || category === activeFilter;
+
+    const visible = matchesSearch && matchesCategory;
+    card.hidden = !visible;
+
+    if (visible) visibleCount++;
+  });
+
+  emptyMessage.hidden = visibleCount !== 0;
+}
+
+searchInput.addEventListener("input", filterGuides);
+
+filterButtons.forEach(button => {
+  button.addEventListener("click", () => {
+    activeFilter = button.dataset.filter;
+
+    filterButtons.forEach(item => {
+      item.classList.toggle("active", item === button);
     });
+
+    filterGuides();
+  });
 });
 
-// BARRE DE RECHERCHE
-const searchInput = document.getElementById("searchInput");
-const tipCards = document.querySelectorAll(".tip-card");
-const noResults = document.getElementById("noResults");
+// Navigation des catégories vers les guides filtrés
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener("click", () => {
+    const target = link.getAttribute("href").slice(1);
 
-searchInput.addEventListener("input", () => {
-    const searchText = searchInput.value.toLowerCase().trim();
-    let visibleCards = 0;
+    if (categories.includes(target)) {
+      activeFilter = target;
+      searchInput.value = "";
 
-    tipCards.forEach(card => {
-        const content = card.textContent.toLowerCase();
-        const keywords = card.dataset.search || "";
+      filterButtons.forEach(button => {
+        button.classList.toggle(
+          "active",
+          button.dataset.filter === target
+        );
+      });
 
-        const matches =
-            content.includes(searchText) ||
-            keywords.toLowerCase().includes(searchText);
+      filterGuides();
 
-        card.style.display = matches ? "block" : "none";
-
-        if (matches) {
-            visibleCards++;
-        }
-    });
-
-    noResults.style.display = visibleCards === 0 ? "block" : "none";
+      setTimeout(() => {
+        document.getElementById("guides").scrollIntoView({
+          behavior: "smooth"
+        });
+      }, 50);
+    }
+  });
 });
 
-// ANNÉE AUTOMATIQUE DANS LE FOOTER
+// Année automatique
 document.getElementById("year").textContent =
-    new Date().getFullYear();
+  new Date().getFullYear();
+
+// Retour en haut
+window.addEventListener("scroll", () => {
+  backToTop.classList.toggle("visible", window.scrollY > 400);
+});
+
+backToTop.addEventListener("click", () => {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+});
