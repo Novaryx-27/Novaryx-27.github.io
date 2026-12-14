@@ -1,24 +1,29 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-CPTRTZM5EB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-CPTRTZM5EB');
-</script>
+  <!-- Google Analytics : conserver cet identifiant -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CPTRTZM5EB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CPTRTZM5EB');
+  </script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="CraftZone : guides, astuces et tutoriels Minecraft Bedrock pour progresser en PVP, construction, redstone et survie.">
+  <meta name="description" content="CraftZone propose des guides et tutoriels Minecraft Bedrock : PVP, construction, redstone et survie. Des conseils pratiques pour apprendre et progresser.">
   <meta name="google-site-verification" content="171gTVyRgEr-iL8rL8sZq2W9GkFwwW35U61r2MaJhG4">
-  <title>CraftZone | Guides Minecraft Bedrock</title>
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://novaryx-27.github.io/">
+  <meta property="og:title" content="CraftZone | Guides Minecraft Bedrock">
+  <meta property="og:description" content="Guides et tutoriels Minecraft Bedrock : PVP, construction, redstone et survie.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://novaryx-27.github.io/">
+  <title>CraftZone | Guides et astuces Minecraft Bedrock</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header class="header">
   <a class="logo" href="#accueil">CRAFT<span>ZONE</span></a>
   <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
@@ -33,12 +38,11 @@
 </header>
 
 <main id="accueil">
-
   <section class="hero">
     <div class="hero-content">
       <span class="eyebrow">LE GUIDE MINECRAFT BEDROCK</span>
       <h1>DEVIENS UN<br><span>MEILLEUR JOUEUR.</span></h1>
-      <p>Des astuces, des tutoriels et des stratégies pour progresser dans tous les domaines de Minecraft Bedrock.</p>
+      <p>Des astuces, des tutoriels et des explications claires pour apprendre, construire et progresser sur Minecraft Bedrock.</p>
       <div class="hero-actions">
         <a class="button button-primary" href="#guides">EXPLORER LES GUIDES</a>
         <a class="button button-outline" href="#categories">LES CATÉGORIES</a>
@@ -50,7 +54,7 @@
 
   <section class="stats">
     <div><strong>04</strong><span>CATÉGORIES</span></div>
-    <div><strong>12</strong><span>GUIDES DE DÉPART</span></div>
+    <div><strong>16</strong><span>GUIDES DISPONIBLES</span></div>
     <div><strong>100%</strong><span>BEDROCK</span></div>
   </section>
 
@@ -58,36 +62,27 @@
     <div class="section-heading">
       <span class="eyebrow">CHOISIS TON DOMAINE</span>
       <h2>EXPLORE <span>CRAFTZONE</span></h2>
-      <p>Chaque rubrique t'aide à développer une compétence différente.</p>
+      <p>Choisis une rubrique pour retrouver les tutoriels qui t'intéressent.</p>
     </div>
-
     <div class="category-grid">
       <a class="category-card pvp-category" href="#pvp">
-        <span class="category-icon">⚔️</span>
-        <span class="category-tag">COMBAT</span>
-        <h3>PVP</h3>
-        <p>Travaille tes techniques et améliore tes combats.</p>
+        <span class="category-icon">⚔️</span><span class="category-tag">COMBAT</span>
+        <h3>PVP</h3><p>Travaille tes bases, ta précision et ta préparation.</p>
         <span class="category-link">VOIR LES GUIDES →</span>
       </a>
       <a class="category-card build-category" href="#construction">
-        <span class="category-icon">🏰</span>
-        <span class="category-tag">CRÉATIVITÉ</span>
-        <h3>CONSTRUCTION</h3>
-        <p>Crée des maisons, des bases et des constructions originales.</p>
+        <span class="category-icon">🏰</span><span class="category-tag">CRÉATIVITÉ</span>
+        <h3>CONSTRUCTION</h3><p>Crée des maisons, des bases et des constructions originales.</p>
         <span class="category-link">VOIR LES GUIDES →</span>
       </a>
       <a class="category-card redstone-category" href="#redstone">
-        <span class="category-icon">🔴</span>
-        <span class="category-tag">TECHNIQUE</span>
-        <h3>REDSTONE</h3>
-        <p>Comprends les composants et invente des mécanismes.</p>
+        <span class="category-icon">🔴</span><span class="category-tag">TECHNIQUE</span>
+        <h3>REDSTONE</h3><p>Comprends les composants et invente des mécanismes.</p>
         <span class="category-link">VOIR LES GUIDES →</span>
       </a>
       <a class="category-card survival-category" href="#survie">
-        <span class="category-icon">🌲</span>
-        <span class="category-tag">AVENTURE</span>
-        <h3>SURVIE</h3>
-        <p>Prépare ton aventure et apprends à gérer tes ressources.</p>
+        <span class="category-icon">🌲</span><span class="category-tag">AVENTURE</span>
+        <h3>SURVIE</h3><p>Prépare ton aventure et apprends à gérer tes ressources.</p>
         <span class="category-link">VOIR LES GUIDES →</span>
       </a>
     </div>
@@ -97,14 +92,12 @@
     <div class="section-heading">
       <span class="eyebrow">APPRENDS QUELQUE CHOSE</span>
       <h2>TOUS LES <span>GUIDES</span></h2>
-      <p>Recherche un sujet ou parcours les tutoriels disponibles.</p>
+      <p>Recherche un sujet ou filtre les tutoriels par catégorie.</p>
     </div>
-
     <div class="search-box">
-      <input id="search-input" type="search" placeholder="Exemple : épée, maison, redstone..." aria-label="Rechercher un guide">
+      <input id="search-input" type="search" placeholder="Exemple : maison, minerai, redstone..." aria-label="Rechercher un guide">
       <span>⌕</span>
     </div>
-
     <div class="filter-list">
       <button class="filter-button active" data-filter="all">TOUS</button>
       <button class="filter-button" data-filter="pvp">PVP</button>
@@ -114,103 +107,89 @@
     </div>
 
     <div class="guide-grid" id="guide-grid">
-
       <article class="guide-card" data-category="pvp" data-search="pvp combat débutant entraînement bases">
-        <div class="guide-card-top"><span>PVP</span><span>FACILE</span></div>
-        <div class="guide-emoji">⚔️</div>
-        <h3>Les bases du PVP Bedrock</h3>
-        <p>Comprends les fondamentaux pour commencer à progresser en combat.</p>
+        <div class="guide-card-top"><span>PVP</span><span>FACILE</span></div><div class="guide-emoji">⚔️</div>
+        <h3>Les bases du PVP Bedrock</h3><p>Comprends les fondamentaux pour commencer à progresser en combat.</p>
         <a href="#guide-pvp-bases">LIRE LE GUIDE →</a>
       </article>
-
       <article class="guide-card" data-category="pvp" data-search="pvp déplacement précision viseur mouvement">
-        <div class="guide-card-top"><span>PVP</span><span>FACILE</span></div>
-        <div class="guide-emoji">🎯</div>
-        <h3>Améliorer sa précision</h3>
-        <p>Travaille ton viseur et tes déplacements pendant les combats.</p>
+        <div class="guide-card-top"><span>PVP</span><span>FACILE</span></div><div class="guide-emoji">🎯</div>
+        <h3>Améliorer sa précision</h3><p>Travaille ton viseur et tes déplacements pendant les combats.</p>
         <a href="#guide-precision">LIRE LE GUIDE →</a>
       </article>
-
-      <article class="guide-card" data-category="pvp" data-search="pvp équipement armure épée bouclier objets">
-        <div class="guide-card-top"><span>PVP</span><span>MOYEN</span></div>
-        <div class="guide-emoji">🛡️</div>
-        <h3>Bien choisir son équipement</h3>
-        <p>Comprends le rôle de ton équipement et prépare ton inventaire.</p>
+      <article class="guide-card" data-category="pvp" data-search="pvp équipement armure épée bouclier objets inventaire">
+        <div class="guide-card-top"><span>PVP</span><span>MOYEN</span></div><div class="guide-emoji">🛡️</div>
+        <h3>Bien choisir son équipement</h3><p>Comprends le rôle de ton équipement et prépare ton inventaire.</p>
         <a href="#guide-equipement">LIRE LE GUIDE →</a>
+      </article>
+      <article class="guide-card" data-category="pvp" data-search="pvp entraînement progresser erreurs analyser duel">
+        <div class="guide-card-top"><span>PVP</span><span>FACILE</span></div><div class="guide-emoji">📈</div>
+        <h3>Progresser avec ses entraînements</h3><p>Organise des séances simples et repère les points à améliorer.</p>
+        <a href="#guide-entrainement">LIRE LE GUIDE →</a>
       </article>
 
       <article class="guide-card" data-category="construction" data-search="construction maison débutant blocs matériaux">
-        <div class="guide-card-top"><span>CONSTRUCTION</span><span>FACILE</span></div>
-        <div class="guide-emoji">🏠</div>
-        <h3>Construire une belle maison</h3>
-        <p>Les étapes pour créer une maison simple avec plus de détails.</p>
+        <div class="guide-card-top"><span>CONSTRUCTION</span><span>FACILE</span></div><div class="guide-emoji">🏠</div>
+        <h3>Construire une belle maison</h3><p>Les étapes pour créer une maison simple avec plus de détails.</p>
         <a href="#guide-maison">LIRE LE GUIDE →</a>
       </article>
-
       <article class="guide-card" data-category="construction" data-search="construction décoration détails profondeur fenêtres">
-        <div class="guide-card-top"><span>CONSTRUCTION</span><span>FACILE</span></div>
-        <div class="guide-emoji">🪟</div>
-        <h3>Ajouter des détails</h3>
-        <p>Donne du relief à tes bâtiments grâce aux petits éléments.</p>
+        <div class="guide-card-top"><span>CONSTRUCTION</span><span>FACILE</span></div><div class="guide-emoji">🪟</div>
+        <h3>Ajouter des détails</h3><p>Donne du relief à tes bâtiments grâce aux petits éléments.</p>
         <a href="#guide-details">LIRE LE GUIDE →</a>
       </article>
-
       <article class="guide-card" data-category="construction" data-search="construction médiéval style château bois pierre">
-        <div class="guide-card-top"><span>CONSTRUCTION</span><span>MOYEN</span></div>
-        <div class="guide-emoji">🏰</div>
-        <h3>Réussir un style médiéval</h3>
-        <p>Découvre les matériaux et formes qui donnent un style médiéval.</p>
+        <div class="guide-card-top"><span>CONSTRUCTION</span><span>MOYEN</span></div><div class="guide-emoji">🏰</div>
+        <h3>Réussir un style médiéval</h3><p>Découvre les matériaux et formes qui donnent un style médiéval.</p>
         <a href="#guide-medieval">LIRE LE GUIDE →</a>
+      </article>
+      <article class="guide-card" data-category="construction" data-search="construction palette couleurs blocs harmonie décoration">
+        <div class="guide-card-top"><span>CONSTRUCTION</span><span>FACILE</span></div><div class="guide-emoji">🎨</div>
+        <h3>Choisir ses blocs et couleurs</h3><p>Compose une palette cohérente avant de commencer un bâtiment.</p>
+        <a href="#guide-palette">LIRE LE GUIDE →</a>
       </article>
 
       <article class="guide-card" data-category="redstone" data-search="redstone débutant poudre signal levier">
-        <div class="guide-card-top"><span>REDSTONE</span><span>FACILE</span></div>
-        <div class="guide-emoji">🔴</div>
-        <h3>Comprendre la Redstone</h3>
-        <p>Découvre les composants essentiels et leur fonctionnement.</p>
+        <div class="guide-card-top"><span>REDSTONE</span><span>FACILE</span></div><div class="guide-emoji">🔴</div>
+        <h3>Comprendre la Redstone</h3><p>Découvre les composants essentiels et leur fonctionnement.</p>
         <a href="#guide-redstone">LIRE LE GUIDE →</a>
       </article>
-
       <article class="guide-card" data-category="redstone" data-search="redstone porte automatique piston mécanisme">
-        <div class="guide-card-top"><span>REDSTONE</span><span>MOYEN</span></div>
-        <div class="guide-emoji">🚪</div>
-        <h3>Créer une porte automatique</h3>
-        <p>Découvre le principe d'une porte qui s'ouvre avec un signal.</p>
+        <div class="guide-card-top"><span>REDSTONE</span><span>MOYEN</span></div><div class="guide-emoji">🚪</div>
+        <h3>Créer une porte automatique</h3><p>Découvre le principe d'une porte qui s'ouvre avec un signal.</p>
         <a href="#guide-porte">LIRE LE GUIDE →</a>
       </article>
-
-      <article class="guide-card" data-category="redstone" data-search="redstone répéteur comparateur circuit">
-        <div class="guide-card-top"><span>REDSTONE</span><span>MOYEN</span></div>
-        <div class="guide-emoji">⚙️</div>
-        <h3>Les composants utiles</h3>
-        <p>Apprends à reconnaître les composants des circuits.</p>
+      <article class="guide-card" data-category="redstone" data-search="redstone répéteur comparateur observateur circuit">
+        <div class="guide-card-top"><span>REDSTONE</span><span>MOYEN</span></div><div class="guide-emoji">⚙️</div>
+        <h3>Les composants utiles</h3><p>Apprends à reconnaître les composants des circuits.</p>
         <a href="#guide-composants">LIRE LE GUIDE →</a>
+      </article>
+      <article class="guide-card" data-category="redstone" data-search="redstone circuit test dépannage signal panne">
+        <div class="guide-card-top"><span>REDSTONE</span><span>FACILE</span></div><div class="guide-emoji">🧩</div>
+        <h3>Tester et corriger un circuit</h3><p>Apprends à repérer les erreurs dans un montage simple.</p>
+        <a href="#guide-circuit">LIRE LE GUIDE →</a>
       </article>
 
       <article class="guide-card" data-category="survie" data-search="survie débutant première nuit ressources abri">
-        <div class="guide-card-top"><span>SURVIE</span><span>FACILE</span></div>
-        <div class="guide-emoji">🌲</div>
-        <h3>Bien commencer sa survie</h3>
-        <p>Organise tes premières journées et prépare un abri.</p>
+        <div class="guide-card-top"><span>SURVIE</span><span>FACILE</span></div><div class="guide-emoji">🌲</div>
+        <h3>Bien commencer sa survie</h3><p>Organise tes premières journées et prépare un abri.</p>
         <a href="#guide-debut-survie">LIRE LE GUIDE →</a>
       </article>
-
       <article class="guide-card" data-category="survie" data-search="survie minerais ressources fer diamant charbon">
-        <div class="guide-card-top"><span>SURVIE</span><span>MOYEN</span></div>
-        <div class="guide-emoji">⛏️</div>
-        <h3>Organiser ses ressources</h3>
-        <p>Prépare tes explorations et range efficacement tes objets.</p>
+        <div class="guide-card-top"><span>SURVIE</span><span>MOYEN</span></div><div class="guide-emoji">⛏️</div>
+        <h3>Organiser ses ressources</h3><p>Prépare tes explorations et range efficacement tes objets.</p>
         <a href="#guide-ressources">LIRE LE GUIDE →</a>
       </article>
-
       <article class="guide-card" data-category="survie" data-search="survie exploration nourriture équipement aventure">
-        <div class="guide-card-top"><span>SURVIE</span><span>FACILE</span></div>
-        <div class="guide-emoji">🧭</div>
-        <h3>Préparer une exploration</h3>
-        <p>Emporte le nécessaire avant de partir loin de ta base.</p>
+        <div class="guide-card-top"><span>SURVIE</span><span>FACILE</span></div><div class="guide-emoji">🧭</div>
+        <h3>Préparer une exploration</h3><p>Emporte le nécessaire avant de partir loin de ta base.</p>
         <a href="#guide-exploration">LIRE LE GUIDE →</a>
       </article>
-
+      <article class="guide-card" data-category="survie" data-search="survie ferme nourriture cultures blé carottes pommes de terre">
+        <div class="guide-card-top"><span>SURVIE</span><span>FACILE</span></div><div class="guide-emoji">🌾</div>
+        <h3>Créer une petite ferme</h3><p>Installe une production simple de nourriture près de ta base.</p>
+        <a href="#guide-ferme">LIRE LE GUIDE →</a>
+      </article>
     </div>
     <p class="empty-message" id="empty-message" hidden>Aucun guide ne correspond à ta recherche.</p>
   </section>
@@ -219,175 +198,172 @@
     <div class="section-heading">
       <span class="eyebrow">PASSE À LA PRATIQUE</span>
       <h2>LES <span>TUTORIELS</span></h2>
-      <p>Retrouve ici le contenu détaillé de chaque guide.</p>
+      <p>Des explications étape par étape pour Minecraft Bedrock.</p>
     </div>
-
     <div class="article-list">
-
       <article class="article" id="guide-pvp-bases">
         <div class="article-heading"><span>PVP / FACILE</span><span>GUIDE 01</span></div>
         <h3>Les bases du PVP Bedrock</h3>
-        <p>Le PVP demande de la précision, de l'observation et de l'entraînement. Avant de chercher des techniques compliquées, maîtrise les bases.</p>
-        <h4>1. Comprends les commandes</h4>
-        <p>Choisis des commandes avec lesquelles tu es à l'aise. Tu dois pouvoir regarder autour de toi, te déplacer et utiliser tes objets sans difficulté.</p>
-        <h4>2. Observe ton adversaire</h4>
-        <p>Regarde sa position et ses mouvements. Évite de foncer sans réfléchir.</p>
-        <h4>3. Entraîne-toi</h4>
-        <p>Fais des combats d'entraînement et essaie de comprendre ce qui fonctionne ou non.</p>
-        <div class="article-tip">CONSEIL : progresse d'abord sur les bases avant de chercher à maîtriser des techniques avancées.</div>
+        <p>Le PVP demande de la précision, de l'observation et de l'entraînement. Avant de chercher des techniques compliquées, maîtrise les bases et apprends à rester attentif à ce qui se passe autour de toi.</p>
+        <h4>1. Comprends tes commandes</h4><p>Choisis une disposition de commandes confortable. Tu dois pouvoir regarder autour de toi, te déplacer et utiliser les objets sans devoir chercher les touches à chaque action.</p>
+        <h4>2. Observe la situation</h4><p>Garde ton adversaire dans ton champ de vision et fais attention à l'environnement. Les obstacles, les différences de hauteur et l'espace disponible changent la façon de jouer.</p>
+        <h4>3. Apprends de chaque partie</h4><p>Après un duel, repère un seul point à améliorer : le placement, la gestion de l'inventaire ou le contrôle de la caméra. Cela rend l'entraînement plus clair.</p>
+        <div class="article-tip">CONSEIL : commence par maîtriser les commandes et la lecture du jeu avant de chercher des techniques avancées.</div>
       </article>
 
       <article class="article" id="guide-precision">
         <div class="article-heading"><span>PVP / FACILE</span><span>GUIDE 02</span></div>
         <h3>Améliorer sa précision</h3>
-        <p>La précision permet de garder ton adversaire dans ton champ de vision et de mieux gérer les échanges.</p>
-        <h4>1. Trouve une sensibilité confortable</h4>
-        <p>Teste différents réglages et conserve celui qui te permet de viser sans mouvements brusques.</p>
-        <h4>2. Garde ton adversaire en vue</h4>
-        <p>Entraîne-toi à suivre ses déplacements sans perdre le contrôle de ta caméra.</p>
-        <h4>3. Fais des sessions courtes</h4>
-        <p>Répète des exercices simples et concentre-toi sur la régularité plutôt que sur la vitesse.</p>
-        <div class="article-tip">CONSEIL : évite de changer tes réglages après chaque combat. Laisse-toi le temps de t'y habituer.</div>
+        <p>La précision dépend surtout du contrôle de la caméra et de la capacité à suivre ce qui se passe à l'écran. Des réglages confortables aident à être plus régulier.</p>
+        <h4>1. Trouve une sensibilité confortable</h4><p>Teste les réglages dans un monde d'entraînement. Une sensibilité trop élevée peut rendre les mouvements difficiles à contrôler ; une sensibilité trop basse peut rendre les rotations lentes.</p>
+        <h4>2. Garde une vue stable</h4><p>Entraîne-toi à suivre une cible en mouvement sans faire de grands mouvements brusques. Cherche d'abord la régularité.</p>
+        <h4>3. Évite de tout changer en même temps</h4><p>Modifie un seul réglage à la fois, puis joue plusieurs parties avant de décider s'il te convient.</p>
+        <div class="article-tip">CONSEIL : garde les réglages qui te semblent naturels et laisse-toi le temps de t'y habituer.</div>
       </article>
 
       <article class="article" id="guide-equipement">
         <div class="article-heading"><span>PVP / MOYEN</span><span>GUIDE 03</span></div>
         <h3>Bien choisir son équipement</h3>
-        <p>Un bon équipement dépend du mode de jeu, des règles du serveur et des objets disponibles.</p>
-        <h4>1. Vérifie ton armure</h4>
-        <p>Une armure adaptée à ton mode de jeu aide à mieux résister pendant les combats.</p>
-        <h4>2. Prépare ton inventaire</h4>
-        <p>Place tes objets importants à des endroits faciles à retrouver.</p>
-        <h4>3. Vérifie tes ressources</h4>
-        <p>Avant de commencer, vérifie que ton équipement est prêt et que tu disposes des objets autorisés par le mode de jeu.</p>
-        <div class="article-tip">CONSEIL : entraîne-toi avec le même équipement que celui utilisé sur ton serveur.</div>
+        <p>Le bon équipement dépend du mode de jeu, des règles du serveur et des objets autorisés. Il est utile de préparer son inventaire avant de rejoindre une partie.</p>
+        <h4>1. Vérifie les règles du mode</h4><p>Certains serveurs utilisent des équipements ou des objets différents. Lis les indications du serveur pour éviter d'arriver avec un équipement qui ne correspond pas au mode.</p>
+        <h4>2. Organise ton inventaire</h4><p>Place les objets importants dans des emplacements faciles à retrouver. Évite de mélanger les objets dont tu as besoin avec les ressources récupérées pendant la partie.</p>
+        <h4>3. Prépare une réserve</h4><p>Vérifie l'état de ton équipement et les objets disponibles avant de commencer. Une préparation simple évite les oublis.</p>
+        <div class="article-tip">CONSEIL : utilise une organisation d'inventaire cohérente d'une partie à l'autre.</div>
+      </article>
+
+      <article class="article" id="guide-entrainement">
+        <div class="article-heading"><span>PVP / FACILE</span><span>GUIDE 04</span></div>
+        <h3>Progresser avec ses entraînements</h3>
+        <p>Un entraînement utile a un objectif précis. Au lieu de vouloir tout améliorer en même temps, choisis un élément du jeu à travailler pendant quelques parties.</p>
+        <h4>1. Choisis un objectif</h4><p>Tu peux travailler le contrôle de la caméra, le déplacement, la lecture de la carte ou l'organisation de ton inventaire.</p>
+        <h4>2. Répète dans des conditions similaires</h4><p>Garde le même mode et des réglages identiques pendant ta séance. Cela permet de mieux voir ce qui change.</p>
+        <h4>3. Fais un petit bilan</h4><p>À la fin, note ce qui s'est amélioré et ce qui reste difficile. Reprends ce point lors de la prochaine séance.</p>
+        <div class="article-tip">CONSEIL : mieux vaut un objectif clair par séance qu'une longue liste de choses à changer.</div>
       </article>
 
       <article class="article" id="guide-maison">
-        <div class="article-heading"><span>CONSTRUCTION / FACILE</span><span>GUIDE 04</span></div>
+        <div class="article-heading"><span>CONSTRUCTION / FACILE</span><span>GUIDE 05</span></div>
         <h3>Construire une belle maison</h3>
-        <p>Une construction réussie commence par une idée claire. Inutile de construire très grand pour obtenir un bon résultat.</p>
-        <h4>1. Choisis un emplacement</h4>
-        <p>Repère un terrain adapté à ton projet et prépare une surface de construction.</p>
-        <h4>2. Définis la forme</h4>
-        <p>Commence par les murs et le plan général. Ajoute ensuite un toit qui correspond au style choisi.</p>
-        <h4>3. Mélange les matériaux</h4>
-        <p>Associe deux ou trois matériaux complémentaires pour éviter un résultat trop uniforme.</p>
-        <h4>4. Termine l'intérieur</h4>
-        <p>Ajoute des coffres, des fours, un lit et des espaces de rangement.</p>
+        <p>Une construction réussie commence par une idée claire. Inutile de construire très grand : une maison simple avec des proportions cohérentes peut déjà donner un très bon résultat.</p>
+        <h4>1. Choisis un emplacement</h4><p>Repère un terrain adapté à ton projet et prépare une surface de construction. Pense à l'espace nécessaire autour de la maison pour les chemins ou un jardin.</p>
+        <h4>2. Définis la forme</h4><p>Commence par le plan au sol, puis monte les murs. Ajoute ensuite un toit qui correspond au style choisi.</p>
+        <h4>3. Mélange les matériaux</h4><p>Associe deux ou trois matériaux complémentaires. Tu peux utiliser un bloc principal pour les murs, un autre pour les contours et un troisième pour le toit.</p>
+        <h4>4. Termine l'intérieur</h4><p>Prévois un espace de rangement, un coin de fabrication, des fours et un endroit pour dormir.</p>
         <div class="article-tip">CONSEIL : construis d'abord une petite maison maîtrisée avant de te lancer dans un grand projet.</div>
       </article>
 
       <article class="article" id="guide-details">
-        <div class="article-heading"><span>CONSTRUCTION / FACILE</span><span>GUIDE 05</span></div>
+        <div class="article-heading"><span>CONSTRUCTION / FACILE</span><span>GUIDE 06</span></div>
         <h3>Ajouter des détails à ses constructions</h3>
-        <p>Les détails donnent de la personnalité à un bâtiment et évitent les grandes surfaces trop plates.</p>
-        <h4>1. Travaille les murs</h4>
-        <p>Utilise des escaliers, des dalles ou des trappes pour varier les formes.</p>
-        <h4>2. Ajoute des fenêtres</h4>
-        <p>Les vitres et les encadrements rendent les façades plus intéressantes.</p>
-        <h4>3. Pense à l'environnement</h4>
-        <p>Ajoute des chemins, des arbres, des jardins ou des éclairages autour du bâtiment.</p>
+        <p>Les détails donnent de la personnalité à un bâtiment et évitent les grandes surfaces trop plates. Ils doivent compléter la forme principale, pas la rendre illisible.</p>
+        <h4>1. Travaille les murs</h4><p>Utilise des escaliers, des dalles, des murets ou des trappes pour varier les formes et créer un peu de profondeur.</p>
+        <h4>2. Ajoute des fenêtres</h4><p>Les vitres, les encadrements et les rebords rendent les façades plus intéressantes. Essaie de garder une disposition cohérente.</p>
+        <h4>3. Pense à l'environnement</h4><p>Ajoute des chemins, des arbres, des jardins ou des éclairages autour du bâtiment pour l'intégrer au paysage.</p>
         <div class="article-tip">CONSEIL : prends du recul régulièrement pour observer ta construction dans son ensemble.</div>
       </article>
 
       <article class="article" id="guide-medieval">
-        <div class="article-heading"><span>CONSTRUCTION / MOYEN</span><span>GUIDE 06</span></div>
+        <div class="article-heading"><span>CONSTRUCTION / MOYEN</span><span>GUIDE 07</span></div>
         <h3>Réussir un style médiéval</h3>
-        <p>Le style médiéval utilise souvent des matériaux naturels, des formes marquées et des toits travaillés.</p>
-        <h4>1. Choisis une palette</h4>
-        <p>Associe des pierres, du bois et quelques blocs décoratifs.</p>
-        <h4>2. Donne du relief</h4>
-        <p>Fais ressortir certains murs et ajoute des piliers pour structurer le bâtiment.</p>
-        <h4>3. Travaille le toit</h4>
-        <p>Un toit incliné peut donner une silhouette plus reconnaissable à ta maison.</p>
-        <div class="article-tip">CONSEIL : garde une palette de blocs cohérente sur toute la construction.</div>
+        <p>Le style médiéval utilise souvent des matériaux naturels, des formes marquées et des toits travaillés. La cohérence entre les bâtiments donne du caractère à un village.</p>
+        <h4>1. Choisis une palette</h4><p>Associe des pierres, du bois et quelques blocs décoratifs. Limite le nombre de matériaux principaux pour garder un ensemble harmonieux.</p>
+        <h4>2. Donne du relief</h4><p>Fais ressortir certains murs et ajoute des piliers pour structurer le bâtiment. Les escaliers et les dalles peuvent aider à dessiner les contours.</p>
+        <h4>3. Travaille le toit</h4><p>Un toit incliné peut donner une silhouette reconnaissable à ta maison. Essaie plusieurs formes sur une petite maquette avant de construire en grand.</p>
+        <div class="article-tip">CONSEIL : garde une palette de blocs cohérente sur tout ton village.</div>
+      </article>
+
+      <article class="article" id="guide-palette">
+        <div class="article-heading"><span>CONSTRUCTION / FACILE</span><span>GUIDE 08</span></div>
+        <h3>Choisir ses blocs et couleurs</h3>
+        <p>Une palette est un petit groupe de blocs qui fonctionnent bien ensemble. La préparer avant de construire évite de changer de style au milieu du projet.</p>
+        <h4>1. Choisis un bloc principal</h4><p>Il représente la plus grande partie du bâtiment. Choisis-le selon l'ambiance recherchée : claire, sombre, naturelle ou industrielle.</p>
+        <h4>2. Ajoute un bloc secondaire</h4><p>Utilise-le pour les angles, les contours ou certaines parties du mur. Il doit compléter le bloc principal sans trop attirer l'attention.</p>
+        <h4>3. Garde un bloc de détail</h4><p>Un troisième matériau peut servir aux fenêtres, aux poutres ou aux petites décorations. Teste les trois blocs côte à côte avant de commencer.</p>
+        <div class="article-tip">CONSEIL : fais un petit échantillon de ta palette dans le monde avant de l'utiliser sur toute la construction.</div>
       </article>
 
       <article class="article" id="guide-redstone">
-        <div class="article-heading"><span>REDSTONE / FACILE</span><span>GUIDE 07</span></div>
+        <div class="article-heading"><span>REDSTONE / FACILE</span><span>GUIDE 09</span></div>
         <h3>Comprendre la Redstone</h3>
-        <p>La Redstone permet de créer des circuits et des mécanismes qui réagissent à des signaux.</p>
-        <h4>1. La poudre de Redstone</h4>
-        <p>Elle sert à relier des composants et à transmettre un signal dans un circuit.</p>
-        <h4>2. Les leviers et boutons</h4>
-        <p>Ils permettent de déclencher manuellement un signal.</p>
-        <h4>3. Les pistons</h4>
-        <p>Ils peuvent déplacer certains blocs lorsqu'ils reçoivent un signal adapté.</p>
-        <h4>4. Teste tes circuits</h4>
-        <p>Construis de petits montages dans un monde de test pour comprendre chaque composant.</p>
+        <p>La Redstone permet de créer des circuits et des mécanismes qui réagissent à des signaux. Pour apprendre, commence par comprendre le rôle de chaque composant séparément.</p>
+        <h4>1. La poudre de Redstone</h4><p>Elle sert à relier des composants et à transmettre un signal dans un circuit. Observe comment elle se connecte aux blocs et aux éléments voisins.</p>
+        <h4>2. Les leviers et boutons</h4><p>Ils permettent de déclencher manuellement un signal. Ce sont de bons points de départ pour tester un circuit.</p>
+        <h4>3. Les pistons</h4><p>Ils peuvent déplacer certains blocs lorsqu'ils reçoivent un signal adapté. Les observer dans un petit montage aide à comprendre leur rôle.</p>
+        <h4>4. Teste tes circuits</h4><p>Construis de petits montages dans un monde de test pour comprendre chaque composant avant de les réunir.</p>
         <div class="article-tip">CONSEIL : Minecraft Bedrock et Java peuvent avoir des différences de fonctionnement. Vérifie toujours tes montages sur Bedrock.</div>
       </article>
 
       <article class="article" id="guide-porte">
-        <div class="article-heading"><span>REDSTONE / MOYEN</span><span>GUIDE 08</span></div>
+        <div class="article-heading"><span>REDSTONE / MOYEN</span><span>GUIDE 10</span></div>
         <h3>Le principe d'une porte automatique</h3>
-        <p>Une porte automatique utilise un signal pour activer un mécanisme d'ouverture.</p>
-        <h4>1. Prépare l'ouverture</h4>
-        <p>Définis l'espace nécessaire pour ta porte et choisis le mécanisme adapté.</p>
-        <h4>2. Choisis les composants</h4>
-        <p>Des pistons, de la poudre de Redstone et un déclencheur peuvent servir dans certains modèles.</p>
-        <h4>3. Teste le circuit</h4>
-        <p>Vérifie que le signal arrive correctement et que les blocs se déplacent comme prévu.</p>
-        <div class="article-tip">CONSEIL : commence avec un montage simple avant d'essayer de cacher tout le circuit.</div>
+        <p>Une porte automatique utilise un signal pour activer un mécanisme d'ouverture. Il existe plusieurs modèles ; commence par comprendre le trajet du signal avant de chercher à cacher le circuit.</p>
+        <h4>1. Prépare l'ouverture</h4><p>Définis l'espace nécessaire pour ta porte et choisis le type de mécanisme adapté à la place disponible.</p>
+        <h4>2. Identifie les composants</h4><p>Selon le modèle, des pistons, de la poudre de Redstone et un déclencheur peuvent être utilisés. Chaque composant doit avoir une fonction claire.</p>
+        <h4>3. Teste séparément</h4><p>Vérifie d'abord le déclencheur, puis le déplacement du mécanisme. Si le montage ne fonctionne pas, teste chaque partie l'une après l'autre.</p>
+        <div class="article-tip">CONSEIL : commence avec un montage visible et simple avant d'essayer de cacher tout le circuit.</div>
       </article>
 
       <article class="article" id="guide-composants">
-        <div class="article-heading"><span>REDSTONE / MOYEN</span><span>GUIDE 09</span></div>
+        <div class="article-heading"><span>REDSTONE / MOYEN</span><span>GUIDE 11</span></div>
         <h3>Les composants utiles</h3>
-        <p>Certains composants permettent de contrôler, prolonger ou modifier les signaux.</p>
-        <h4>Répéteur</h4>
-        <p>Il peut retransmettre un signal et introduire un délai réglable.</p>
-        <h4>Comparateur</h4>
-        <p>Il permet de comparer ou de mesurer certains signaux selon le montage.</p>
-        <h4>Observateur</h4>
-        <p>Il détecte certains changements de blocs et produit un signal.</p>
+        <p>Certains composants permettent de contrôler, prolonger ou modifier les signaux. Les connaître aide à comprendre des circuits plus complexes.</p>
+        <h4>Répéteur</h4><p>Il peut retransmettre un signal et introduire un délai réglable. Il est utile lorsque le signal doit être prolongé ou retardé.</p>
+        <h4>Comparateur</h4><p>Il permet de comparer ou de mesurer certains signaux selon le montage. Il est souvent utilisé dans des systèmes de tri ou de détection.</p>
+        <h4>Observateur</h4><p>Il détecte certains changements de blocs et produit un signal. Il peut servir à déclencher un mécanisme lorsqu'un bloc change.</p>
         <div class="article-tip">CONSEIL : apprends à reconnaître chaque composant avant de construire des circuits complexes.</div>
       </article>
 
+      <article class="article" id="guide-circuit">
+        <div class="article-heading"><span>REDSTONE / FACILE</span><span>GUIDE 12</span></div>
+        <h3>Tester et corriger un circuit</h3>
+        <p>Quand un circuit ne fonctionne pas, il est plus facile de chercher l'erreur en vérifiant les éléments un par un plutôt qu'en reconstruisant tout le montage.</p>
+        <h4>1. Vérifie la source</h4><p>Assure-toi que le levier, le bouton ou le déclencheur produit bien un signal.</p>
+        <h4>2. Suis le trajet du signal</h4><p>Observe chaque partie du circuit et repère l'endroit où le signal ne se comporte plus comme prévu.</p>
+        <h4>3. Teste une modification à la fois</h4><p>Change un seul élément, puis vérifie le résultat. Tu sauras ainsi quelle modification a corrigé ou aggravé le problème.</p>
+        <div class="article-tip">CONSEIL : garde une copie simple de ton montage avant de le modifier.</div>
+      </article>
+
       <article class="article" id="guide-debut-survie">
-        <div class="article-heading"><span>SURVIE / FACILE</span><span>GUIDE 10</span></div>
+        <div class="article-heading"><span>SURVIE / FACILE</span><span>GUIDE 13</span></div>
         <h3>Bien commencer sa survie</h3>
-        <p>Les premières journées sont importantes pour préparer une base et récupérer les ressources nécessaires.</p>
-        <h4>1. Récupère du bois</h4>
-        <p>Le bois permet de fabriquer tes premiers outils et objets utiles.</p>
-        <h4>2. Fabrique des outils</h4>
-        <p>Prépare une pioche et les autres outils nécessaires à tes premières activités.</p>
-        <h4>3. Trouve de la nourriture</h4>
-        <p>Prévois de quoi restaurer ta faim pendant tes déplacements.</p>
-        <h4>4. Prépare un abri</h4>
-        <p>Installe un endroit sûr où ranger tes objets et passer la nuit.</p>
-        <div class="article-tip">CONSEIL : garde toujours quelques ressources de base dans un coffre de ta maison.</div>
+        <p>Les premières journées servent à préparer une base et à récupérer les ressources nécessaires. Avance dans un ordre simple pour ne pas te disperser.</p>
+        <h4>1. Récupère du bois</h4><p>Le bois permet de fabriquer tes premiers outils et objets utiles. Transforme une partie des bûches en planches et fabrique une table de craft.</p>
+        <h4>2. Fabrique des outils</h4><p>Prépare les outils nécessaires à tes premières activités et améliore-les lorsque tu récupères de nouveaux matériaux.</p>
+        <h4>3. Trouve de la nourriture</h4><p>Prévois de quoi restaurer ta faim pendant tes déplacements. Une petite réserve près de ta base est pratique.</p>
+        <h4>4. Prépare un abri</h4><p>Installe un endroit où ranger tes objets et passer la nuit. Tu pourras l'améliorer au fur et à mesure.</p>
+        <div class="article-tip">CONSEIL : garde quelques ressources de base dans un coffre pour éviter de repartir de zéro après une exploration.</div>
       </article>
 
       <article class="article" id="guide-ressources">
-        <div class="article-heading"><span>SURVIE / MOYEN</span><span>GUIDE 11</span></div>
+        <div class="article-heading"><span>SURVIE / MOYEN</span><span>GUIDE 14</span></div>
         <h3>Organiser ses ressources</h3>
-        <p>Un inventaire bien organisé permet de retrouver rapidement ce dont tu as besoin.</p>
-        <h4>1. Classe tes objets</h4>
-        <p>Regroupe les minerais, les blocs, la nourriture et les outils dans des coffres différents.</p>
-        <h4>2. Garde une réserve</h4>
-        <p>Évite d'utiliser toutes tes ressources rares dans un seul projet.</p>
-        <h4>3. Prépare tes sorties</h4>
-        <p>Avant une exploration, prends uniquement les objets utiles à ton objectif.</p>
-        <div class="article-tip">CONSEIL : crée une zone de stockage près de tes espaces de fabrication.</div>
+        <p>Un inventaire et un espace de stockage bien organisés permettent de retrouver rapidement ce dont tu as besoin et de mieux préparer tes projets.</p>
+        <h4>1. Classe tes objets</h4><p>Regroupe les minerais, les blocs, la nourriture et les outils dans des coffres différents. Utilise des panneaux ou des cadres pour identifier les rangements.</p>
+        <h4>2. Garde une réserve</h4><p>Évite d'utiliser toutes tes ressources rares dans un seul projet. Conserve une petite réserve pour les réparations et les prochaines fabrications.</p>
+        <h4>3. Prépare tes sorties</h4><p>Avant une exploration, prends les objets utiles à ton objectif et laisse le reste dans ta base.</p>
+        <div class="article-tip">CONSEIL : place ta zone de stockage près de tes espaces de fabrication pour gagner du temps.</div>
       </article>
 
       <article class="article" id="guide-exploration">
-        <div class="article-heading"><span>SURVIE / FACILE</span><span>GUIDE 12</span></div>
+        <div class="article-heading"><span>SURVIE / FACILE</span><span>GUIDE 15</span></div>
         <h3>Préparer une exploration</h3>
-        <p>Partir sans préparation peut compliquer le retour à ta base. Prévois le nécessaire avant de t'éloigner.</p>
-        <h4>1. Prends de la nourriture</h4>
-        <p>Emporte une réserve suffisante pour ton trajet.</p>
-        <h4>2. Vérifie ton équipement</h4>
-        <p>Prends des outils adaptés et une armure selon les dangers rencontrés.</p>
-        <h4>3. Repère ton chemin</h4>
-        <p>Utilise des repères, une carte ou tes coordonnées pour retrouver ta base.</p>
-        <h4>4. Garde de la place</h4>
-        <p>Prévois de l'espace dans ton inventaire pour les objets récupérés.</p>
-        <div class="article-tip">CONSEIL : note les coordonnées de ta base pour éviter de te perdre.</div>
+        <p>Partir sans préparation peut compliquer le retour à ta base. Prévois le nécessaire et garde des repères pour retrouver ton chemin.</p>
+        <h4>1. Prends de la nourriture</h4><p>Emporte une réserve suffisante pour ton trajet et garde une place dans ton inventaire pour les objets trouvés.</p>
+        <h4>2. Vérifie ton équipement</h4><p>Prends des outils adaptés à ton objectif et vérifie leur durabilité avant de partir.</p>
+        <h4>3. Repère ton chemin</h4><p>Utilise des repères visibles, une carte ou tes coordonnées pour retrouver ta base. Note les coordonnées importantes.</p>
+        <h4>4. Prévois le retour</h4><p>Ne remplis pas entièrement ton inventaire dès le départ et garde de quoi rentrer sans devoir abandonner tes trouvailles.</p>
+        <div class="article-tip">CONSEIL : note les coordonnées de ta base avant de partir loin.</div>
       </article>
 
+      <article class="article" id="guide-ferme">
+        <div class="article-heading"><span>SURVIE / FACILE</span><span>GUIDE 16</span></div>
+        <h3>Créer une petite ferme</h3>
+        <p>Une petite ferme près de ta base permet de produire régulièrement de la nourriture. Commence avec une parcelle facile à entretenir.</p>
+        <h4>1. Prépare le terrain</h4><p>Choisis une zone plate proche d'une source d'eau. Prévois assez de place pour circuler et récolter facilement.</p>
+        <h4>2. Prépare les cultures</h4><p>Utilise une houe pour préparer la terre et plante les graines ou les cultures adaptées. Vérifie que les plantations sont proches de l'eau.</p>
+        <h4>3. Récolte et replante</h4><p>Quand les cultures sont mûres, récupère-les et replante une partie pour conserver une production régulière.</p>
+        <div class="article-tip">CONSEIL : commence petit, puis agrandis ta ferme quand tu connais mieux tes besoins.</div>
+      </article>
     </div>
   </section>
 
@@ -397,25 +373,20 @@
     <p>Explore les guides, entraîne-toi et construis ton propre univers.</p>
     <a href="#guides" class="button button-primary">CHOISIR UN GUIDE</a>
   </section>
-
 </main>
 
 <footer class="footer">
   <a class="logo" href="#accueil">CRAFT<span>ZONE</span></a>
   <p>Guides et astuces pour Minecraft Bedrock.</p>
   <div class="footer-links">
-    <a href="#accueil">Accueil</a>
-    <a href="#guides">Guides</a>
-    <a href="#pvp">PVP</a>
-    <a href="#construction">Construction</a>
-    <a href="#redstone">Redstone</a>
-    <a href="#survie">Survie</a>
+    <a href="#accueil">Accueil</a><a href="#guides">Guides</a>
+    <a href="#pvp">PVP</a><a href="#construction">Construction</a>
+    <a href="#redstone">Redstone</a><a href="#survie">Survie</a>
   </div>
   <p class="copyright">© <span id="year"></span> CraftZone. Site indépendant non affilié à Mojang ou Microsoft.</p>
 </footer>
 
 <button id="back-to-top" aria-label="Retour en haut">↑</button>
-
 <script src="script.js"></script>
 </body>
 </html>
