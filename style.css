@@ -280,16 +280,20 @@ button, input {
   box-shadow: 0 10px 28px #0008;
 }
 
-.category-image {
+/* Emojis des catégories */
+.category-emoji {
   width: 65px;
   height: 65px;
-  object-fit: contain;
-  image-rendering: pixelated;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 48px;
+  line-height: 1;
   margin-bottom: 18px;
   transition: transform .25s, filter .25s;
 }
 
-.category-card:hover .category-image {
+.category-card:hover .category-emoji {
   transform: scale(1.15);
   filter: drop-shadow(0 0 10px #39ff1480);
 }
@@ -412,25 +416,21 @@ button, input {
   color: #9da99e;
 }
 
-.guide-image {
+/* Emojis des guides */
+.guide-emoji {
   height: 85px;
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: flex-start;
+  font-size: 48px;
+  line-height: 1;
   margin: 20px 0 12px;
-}
-
-.guide-image img {
-  width: 65px;
-  height: 65px;
-  object-fit: contain;
-  image-rendering: pixelated;
   transition: transform .25s, filter .25s;
 }
 
-.guide-card:hover .guide-image img {
-  transform: scale(1.15);
+.guide-card:hover .guide-emoji {
+  transform: scale(1.12);
   filter: drop-shadow(0 0 12px #39ff1480);
 }
 
@@ -658,18 +658,15 @@ button, input {
     min-height: 220px;
   }
 
-  .category-image {
+  .category-emoji {
     width: 58px;
     height: 58px;
+    font-size: 44px;
   }
 
-  .guide-image {
+  .guide-emoji {
     height: 75px;
-  }
-
-  .guide-image img {
-    width: 58px;
-    height: 58px;
+    font-size: 44px;
   }
 
   .article {
