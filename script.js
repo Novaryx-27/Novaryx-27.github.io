@@ -16,22 +16,43 @@ const categories = [
   "survie"
 ];
 
-// Menu mobile
-menuToggle.addEventListener("click", () => {
-  const isOpen = navigation.classList.toggle("active");
-  menuToggle.textContent = isOpen ? "✕" : "☰";
-});
+// Ajouter la base de données au menu
+if (navigation && !navigation.querySelector('a[href="database.html"]')) {
+  const databaseLink = document.createElement("a");
+  databaseLink.href = "database.html";
+  databaseLink.textContent = "Base de données";
+  navigation.appendChild(databaseLink);
+}
 
-// Fermer le menu
-navigation.querySelectorAll("a").forEach(link => {
-  link.addEventListener("click", () => {
-    navigation.classList.remove("active");
-    menuToggle.textContent = "☰";
+// Ajouter le lien au pied de page
+const footerLinks = document.querySelector(".footer-links");
+
+if (footerLinks && !footerLinks.querySelector('a[href="database.html"]')) {
+  const databaseLink = document.createElement("a");
+  databaseLink.href = "database.html";
+  databaseLink.textContent = "Base de données";
+  footerLinks.appendChild(databaseLink);
+}
+
+// Menu mobile
+if (menuToggle && navigation) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("active");
+    menuToggle.textContent = isOpen ? "✕" : "☰";
   });
-});
+
+  navigation.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navigation.classList.remove("active");
+      menuToggle.textContent = "☰";
+    });
+  });
+}
 
 // Recherche et filtres
 function filterGuides() {
+  if (!searchInput || !emptyMessage) return;
+
   const query = searchInput.value.toLowerCase().trim();
   let visibleCount = 0;
 
@@ -53,7 +74,9 @@ function filterGuides() {
   emptyMessage.hidden = visibleCount !== 0;
 }
 
-searchInput.addEventListener("input", filterGuides);
+if (searchInput) {
+  searchInput.addEventListener("input", filterGuides);
+}
 
 filterButtons.forEach(button => {
   button.addEventListener("click", () => {
@@ -72,7 +95,7 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
   link.addEventListener("click", () => {
     const target = link.getAttribute("href").slice(1);
 
-    if (categories.includes(target)) {
+    if (categories.includes(target) && searchInput) {
       activeFilter = target;
       searchInput.value = "";
 
@@ -95,17 +118,22 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
 });
 
 // Année automatique
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+const year = document.getElementById("year");
+
+if (year) {
+  year.textContent = new Date().getFullYear();
+}
 
 // Retour en haut
-window.addEventListener("scroll", () => {
-  backToTop.classList.toggle("visible", window.scrollY > 400);
-});
-
-backToTop.addEventListener("click", () => {
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
+if (backToTop) {
+  window.addEventListener("scroll", () => {
+    backToTop.classList.toggle("visible", window.scrollY > 400);
   });
-});
+
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+}
