@@ -1,0 +1,605 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Base de données Minecraft Bedrock : blocs, objets, mobs, enchantements et équipements.">
+  <title>Base de données | CraftZone</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .database-hero {
+      padding: 75px 7%;
+      text-align: center;
+      background: radial-gradient(ellipse at center, #18351d, #080b09 75%);
+      border-bottom: 1px solid #293a2d;
+    }
+
+    .database-hero h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: clamp(30px, 5vw, 52px);
+      margin-bottom: 15px;
+    }
+
+    .database-hero h1 span,
+    .database-hero .eyebrow {
+      color: #39ff14;
+    }
+
+    .database-hero p {
+      color: #a4afa6;
+      max-width: 650px;
+      margin: auto;
+      line-height: 1.5;
+    }
+
+    .database-container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 65px 6%;
+    }
+
+    .database-search {
+      width: 100%;
+      padding: 17px;
+      background: #111813;
+      color: white;
+      border: 1px solid #293a2d;
+      border-radius: 5px;
+      outline: none;
+      margin-bottom: 22px;
+    }
+
+    .database-search:focus {
+      border-color: #39ff14;
+    }
+
+    .database-filters {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-bottom: 35px;
+    }
+
+    .database-filters button {
+      padding: 10px 16px;
+      background: #111813;
+      border: 1px solid #293a2d;
+      color: #a4afa6;
+      border-radius: 4px;
+      cursor: pointer;
+      font-family: 'Orbitron', sans-serif;
+      font-size: 10px;
+    }
+
+    .database-filters button.active,
+    .database-filters button:hover {
+      background: #39ff14;
+      border-color: #39ff14;
+      color: #071007;
+    }
+
+    .database-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .database-card {
+      background: #111813;
+      border: 1px solid #293a2d;
+      border-radius: 7px;
+      padding: 23px;
+      transition: .2s;
+    }
+
+    .database-card:hover {
+      border-color: #39ff14;
+      transform: translateY(-4px);
+    }
+
+    .database-card[hidden] {
+      display: none;
+    }
+
+    .database-icon {
+      font-size: 38px;
+      margin-bottom: 14px;
+    }
+
+    .database-tag {
+      color: #39ff14;
+      font-family: 'Orbitron', sans-serif;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    .database-card h2 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 17px;
+      margin: 12px 0;
+    }
+
+    .database-card p {
+      color: #a4afa6;
+      line-height: 1.5;
+      min-height: 65px;
+    }
+
+    .database-card details {
+      margin-top: 17px;
+      border-top: 1px solid #293a2d;
+      padding-top: 13px;
+    }
+
+    .database-card summary {
+      color: #39ff14;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .database-card details p {
+      margin-top: 12px;
+      min-height: 0;
+      font-size: 16px;
+    }
+
+    .database-empty {
+      color: #a4afa6;
+      text-align: center;
+      padding: 35px;
+    }
+
+    .database-back {
+      display: inline-block;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 850px) {
+      .database-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 550px) {
+      .database-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header">
+  <a class="logo" href="index.html">CRAFT<span>ZONE</span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+  <nav class="navigation" id="navigation">
+    <a href="index.html">Accueil</a>
+    <a href="index.html#guides">Guides</a>
+    <a href="index.html#pvp">PVP</a>
+    <a href="index.html#construction">Construction</a>
+    <a href="index.html#redstone">Redstone</a>
+    <a href="index.html#survie">Survie</a>
+    <a href="database.html">Base de données</a>
+  </nav>
+</header>
+
+<section class="database-hero">
+  <span class="eyebrow">ENCYCLOPÉDIE CRAFTZONE</span>
+  <h1>BASE DE <span>DONNÉES</span></h1>
+  <p>
+    Découvre les blocs, objets, créatures, enchantements
+    et équipements de Minecraft Bedrock.
+  </p>
+</section>
+
+<main class="database-container">
+
+  <input
+    type="search"
+    id="database-search"
+    class="database-search"
+    placeholder="Rechercher un bloc, un objet, un mob..."
+    aria-label="Rechercher dans la base de données"
+  >
+
+  <div class="database-filters">
+    <button class="active" data-category="all">TOUT</button>
+    <button data-category="blocs">BLOCS</button>
+    <button data-category="objets">OBJETS</button>
+    <button data-category="mobs">MOBS</button>
+    <button data-category="enchantements">ENCHANTEMENTS</button>
+    <button data-category="equipements">ÉQUIPEMENTS</button>
+  </div>
+
+  <div class="database-grid" id="database-grid">
+
+    <!-- BLOCS -->
+
+    <article class="database-card" data-category="blocs">
+      <div class="database-icon">💎</div>
+      <span class="database-tag">BLOC</span>
+      <h2>Minerai de diamant</h2>
+      <p>Un minerai rare permettant d'obtenir des diamants.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il se trouve sous terre. Utilise une pioche adaptée pour récupérer le diamant.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="blocs">
+      <div class="database-icon">🟩</div>
+      <span class="database-tag">BLOC</span>
+      <h2>Bloc d'émeraude</h2>
+      <p>Un bloc décoratif fabriqué avec des émeraudes.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il faut neuf émeraudes pour fabriquer un bloc d'émeraude sur une table de fabrication.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="blocs">
+      <div class="database-icon">🧱</div>
+      <span class="database-tag">BLOC</span>
+      <h2>Pierre</h2>
+      <p>Un matériau très courant dans le monde Minecraft.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Elle peut être obtenue en minant de la pierre avec une pioche adaptée. Elle sert à de nombreuses constructions.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="blocs">
+      <div class="database-icon">🪵</div>
+      <span class="database-tag">BLOC</span>
+      <h2>Bois de chêne</h2>
+      <p>Un matériau de base pour fabriquer et construire.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il est obtenu à partir des arbres de chêne. Il permet de fabriquer des planches et de nombreux objets.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="blocs">
+      <div class="database-icon">🧊</div>
+      <span class="database-tag">BLOC</span>
+      <h2>Glace</h2>
+      <p>Un bloc froid qui peut modifier les déplacements.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>La glace permet notamment de créer des surfaces glissantes et des circuits de déplacement.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="blocs">
+      <div class="database-icon">🔥</div>
+      <span class="database-tag">BLOC</span>
+      <h2>Obsidienne</h2>
+      <p>Un bloc résistant utilisé dans les constructions importantes.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Elle est notamment utilisée pour fabriquer un portail du Nether. Il faut une pioche en diamant ou en netherite pour la récupérer.</p>
+      </details>
+    </article>
+
+    <!-- OBJETS -->
+
+    <article class="database-card" data-category="objets">
+      <div class="database-icon">🧭</div>
+      <span class="database-tag">OBJET</span>
+      <h2>Boussole</h2>
+      <p>Un objet permettant de retrouver une direction.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>La boussole classique indique la direction du point d'apparition initial du monde.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="objets">
+      <div class="database-icon">🗺️</div>
+      <span class="database-tag">OBJET</span>
+      <h2>Carte</h2>
+      <p>Un outil pour observer les zones explorées.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Elle représente une partie du monde et permet de mieux se repérer pendant une exploration.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="objets">
+      <div class="database-icon">🪣</div>
+      <span class="database-tag">OBJET</span>
+      <h2>Seau</h2>
+      <p>Un objet permettant de transporter certains liquides.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il peut transporter de l'eau, de la lave et du lait selon son utilisation.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="objets">
+      <div class="database-icon">🍎</div>
+      <span class="database-tag">OBJET</span>
+      <h2>Pomme dorée</h2>
+      <p>Un aliment spécial qui apporte des effets utiles.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Elle restaure de la nourriture et donne notamment des effets d'absorption et de régénération.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="objets">
+      <div class="database-icon">🪝</div>
+      <span class="database-tag">OBJET</span>
+      <h2>Canne à pêche</h2>
+      <p>Un outil permettant de pêcher dans l'eau.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Elle permet de récupérer des poissons et d'autres objets. Certains enchantements peuvent l'améliorer.</p>
+      </details>
+    </article>
+
+    <!-- MOBS -->
+
+    <article class="database-card" data-category="mobs">
+      <div class="database-icon">🧟</div>
+      <span class="database-tag">MOB HOSTILE</span>
+      <h2>Zombie</h2>
+      <p>Une créature hostile qui apparaît notamment dans les zones sombres.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il attaque les joueurs à proximité et peut laisser tomber de la chair putréfiée.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="mobs">
+      <div class="database-icon">💀</div>
+      <span class="database-tag">MOB HOSTILE</span>
+      <h2>Squelette</h2>
+      <p>Une créature qui attaque à distance avec un arc.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il laisse généralement tomber des os et parfois des flèches.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="mobs">
+      <div class="database-icon">🐉</div>
+      <span class="database-tag">BOSS</span>
+      <h2>Ender Dragon</h2>
+      <p>Le boss principal de la dimension de l'End.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il protège l'île centrale de l'End. Le vaincre permet notamment d'accéder au portail de sortie.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="mobs">
+      <div class="database-icon">🐺</div>
+      <span class="database-tag">MOB PASSIF</span>
+      <h2>Loup</h2>
+      <p>Un animal qui peut devenir un compagnon du joueur.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il peut être apprivoisé avec des os. Une fois apprivoisé, il peut accompagner son propriétaire.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="mobs">
+      <div class="database-icon">🧟‍♂️</div>
+      <span class="database-tag">MOB HOSTILE</span>
+      <h2>Creeper</h2>
+      <p>Une créature connue pour son explosion à proximité du joueur.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il s'approche silencieusement et explose lorsqu'il arrive suffisamment près du joueur.</p>
+      </details>
+    </article>
+
+    <!-- ENCHANTEMENTS -->
+
+    <article class="database-card" data-category="enchantements">
+      <div class="database-icon">⚔️</div>
+      <span class="database-tag">ENCHANTEMENT</span>
+      <h2>Tranchant</h2>
+      <p>Augmente les dégâts infligés avec une épée.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il améliore les dégâts de l'arme contre différentes créatures.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="enchantements">
+      <div class="database-icon">🛡️</div>
+      <span class="database-tag">ENCHANTEMENT</span>
+      <h2>Protection</h2>
+      <p>Réduit une partie des dégâts reçus.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il peut être appliqué aux pièces d'armure compatibles.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="enchantements">
+      <div class="database-icon">⛏️</div>
+      <span class="database-tag">ENCHANTEMENT</span>
+      <h2>Efficacité</h2>
+      <p>Permet de casser certains blocs plus rapidement.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il améliore la vitesse de minage des outils compatibles.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="enchantements">
+      <div class="database-icon">✨</div>
+      <span class="database-tag">ENCHANTEMENT</span>
+      <h2>Solidité</h2>
+      <p>Permet de réduire la consommation de durabilité.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il donne une chance à l'objet de ne pas perdre de durabilité lorsqu'il est utilisé.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="enchantements">
+      <div class="database-icon">💚</div>
+      <span class="database-tag">ENCHANTEMENT</span>
+      <h2>Raccommodage</h2>
+      <p>Utilise l'expérience pour réparer un objet compatible.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Une partie de l'expérience récupérée sert à réparer l'objet enchanté.</p>
+      </details>
+    </article>
+
+    <!-- ÉQUIPEMENTS -->
+
+    <article class="database-card" data-category="equipements">
+      <div class="database-icon">💎</div>
+      <span class="database-tag">ÉQUIPEMENT</span>
+      <h2>Armure en diamant</h2>
+      <p>Une armure offrant une protection importante.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Elle est fabriquée avec des diamants et comporte quatre pièces : casque, plastron, jambières et bottes.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="equipements">
+      <div class="database-icon">⚔️</div>
+      <span class="database-tag">ÉQUIPEMENT</span>
+      <h2>Épée en netherite</h2>
+      <p>Une arme puissante fabriquée à partir d'une épée en diamant améliorée.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Elle nécessite une épée en diamant et un lingot de netherite avec le modèle de forge d'amélioration correspondant.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="equipements">
+      <div class="database-icon">🏹</div>
+      <span class="database-tag">ÉQUIPEMENT</span>
+      <h2>Arc</h2>
+      <p>Une arme permettant d'attaquer à distance.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il utilise des flèches et peut recevoir plusieurs enchantements utiles.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="equipements">
+      <div class="database-icon">🪽</div>
+      <span class="database-tag">ÉQUIPEMENT</span>
+      <h2>Élytres</h2>
+      <p>Un équipement permettant de planer dans les airs.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Les élytres se trouvent dans les cités de l'End et peuvent être utilisées avec des fusées pour prendre de la vitesse.</p>
+      </details>
+    </article>
+
+    <article class="database-card" data-category="equipements">
+      <div class="database-icon">🔱</div>
+      <span class="database-tag">ÉQUIPEMENT</span>
+      <h2>Trident</h2>
+      <p>Une arme utilisable au corps à corps ou à distance.</p>
+      <details>
+        <summary>En savoir plus</summary>
+        <p>Il peut recevoir des enchantements spécifiques comme Loyauté, Impulsion ou Canalisation.</p>
+      </details>
+    </article>
+
+  </div>
+
+  <p id="database-empty" class="database-empty" hidden>
+    Aucun résultat trouvé. Essaie une autre recherche.
+  </p>
+
+  <div style="text-align:center">
+    <a href="index.html" class="button button-primary database-back">
+      ← RETOUR À CRAFTZONE
+    </a>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <a class="logo" href="index.html">CRAFT<span>ZONE</span></a>
+  <p>Guides et astuces pour Minecraft Bedrock.</p>
+  <div class="footer-links">
+    <a href="index.html">Accueil</a>
+    <a href="index.html#guides">Guides</a>
+    <a href="database.html">Base de données</a>
+  </div>
+  <p class="copyright">
+    © <span id="year"></span> CraftZone.
+    Site indépendant non affilié à Mojang ou Microsoft.
+  </p>
+</footer>
+
+<script>
+  const search = document.getElementById("database-search");
+  const cards = document.querySelectorAll(".database-card");
+  const filters = document.querySelectorAll(".database-filters button");
+  const empty = document.getElementById("database-empty");
+
+  let activeCategory = "all";
+
+  function filterDatabase() {
+    const query = search.value.toLowerCase().trim();
+    let count = 0;
+
+    cards.forEach(card => {
+      const text = card.textContent.toLowerCase();
+      const matchesText = text.includes(query);
+      const matchesCategory =
+        activeCategory === "all" ||
+        card.dataset.category === activeCategory;
+
+      const visible = matchesText && matchesCategory;
+      card.hidden = !visible;
+
+      if (visible) count++;
+    });
+
+    empty.hidden = count !== 0;
+  }
+
+  search.addEventListener("input", filterDatabase);
+
+  filters.forEach(button => {
+    button.addEventListener("click", () => {
+      activeCategory = button.dataset.category;
+
+      filters.forEach(item => {
+        item.classList.toggle("active", item === button);
+      });
+
+      filterDatabase();
+    });
+  });
+
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+  const menuToggle = document.getElementById("menu-toggle");
+  const navigation = document.getElementById("navigation");
+
+  menuToggle.addEventListener("click", () => {
+    const open = navigation.classList.toggle("active");
+    menuToggle.textContent = open ? "✕" : "☰";
+  });
+
+  navigation.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navigation.classList.remove("active");
+      menuToggle.textContent = "☰";
+    });
+  });
+</script>
+
+</body>
+</html>
