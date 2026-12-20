@@ -7,6 +7,7 @@
   <meta name="description" content="Base de données Minecraft Bedrock : blocs, objets, mobs, enchantements et équipements.">
   <title>Base de données | CraftZone</title>
   <link rel="stylesheet" href="style.css">
+
   <style>
     .database-hero {
       padding: 75px 7%;
@@ -48,6 +49,7 @@
       border-radius: 5px;
       outline: none;
       margin-bottom: 22px;
+      box-sizing: border-box;
     }
 
     .database-search:focus {
@@ -123,7 +125,7 @@
 
     .database-card p {
       color: #a4afa6;
-      line-height: 1.5;
+      line-height: 1.6;
       min-height: 65px;
     }
 
@@ -142,7 +144,7 @@
     .database-card details p {
       margin-top: 12px;
       min-height: 0;
-      font-size: 16px;
+      font-size: 14px;
     }
 
     .database-empty {
@@ -175,6 +177,7 @@
 <header class="header">
   <a class="logo" href="index.html">CRAFT<span>ZONE</span></a>
   <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+
   <nav class="navigation" id="navigation">
     <a href="index.html">Accueil</a>
     <a href="index.html#guides">Guides</a>
@@ -190,8 +193,8 @@
   <span class="eyebrow">ENCYCLOPÉDIE CRAFTZONE</span>
   <h1>BASE DE <span>DONNÉES</span></h1>
   <p>
-    Découvre les blocs, objets, créatures, enchantements
-    et équipements de Minecraft Bedrock.
+    Découvre les caractéristiques, les utilisations et les meilleures astuces
+    des blocs, objets, créatures, enchantements et équipements de Minecraft Bedrock.
   </p>
 </section>
 
@@ -220,67 +223,130 @@
 
     <article class="database-card" data-category="blocs">
       <div class="database-icon">💎</div>
-      <span class="database-tag">BLOC</span>
+      <span class="database-tag">BLOC / MINERAI</span>
       <h2>Minerai de diamant</h2>
-      <p>Un minerai rare permettant d'obtenir des diamants.</p>
+      <p>Un minerai précieux utilisé pour obtenir l'une des ressources les plus importantes du jeu.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il se trouve sous terre. Utilise une pioche adaptée pour récupérer le diamant.</p>
+        <summary>Informations et astuces</summary>
+        <p>
+          <strong>Obtention :</strong> il apparaît dans les profondeurs du monde normal,
+          principalement dans les couches basses. La couche Y=-58 est souvent utilisée
+          pour rechercher des diamants.<br><br>
+          <strong>Outil :</strong> une pioche en fer, diamant ou netherite est nécessaire
+          pour récupérer le diamant. Une pioche avec Toucher de soie récupère le minerai lui-même.<br><br>
+          <strong>Utilité :</strong> fabriquer des outils, des armes, une armure et
+          d'autres équipements en diamant.<br><br>
+          <strong>Astuce :</strong> Fortune III augmente le nombre de diamants obtenus
+          en minant le minerai. Explore aussi les grandes cavernes profondes.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="blocs">
       <div class="database-icon">🟩</div>
-      <span class="database-tag">BLOC</span>
+      <span class="database-tag">BLOC / RESSOURCE</span>
       <h2>Bloc d'émeraude</h2>
-      <p>Un bloc décoratif fabriqué avec des émeraudes.</p>
+      <p>Un bloc compact qui permet de stocker les émeraudes et de réaliser certaines constructions.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il faut neuf émeraudes pour fabriquer un bloc d'émeraude sur une table de fabrication.</p>
+        <summary>Informations et astuces</summary>
+        <p>
+          <strong>Fabrication :</strong> 9 émeraudes dans une grille de fabrication.<br><br>
+          <strong>Obtention :</strong> il peut aussi être récupéré en le minant avec une
+          pioche adaptée.<br><br>
+          <strong>Utilité :</strong> stocker de grandes quantités d'émeraudes,
+          décorer une construction ou alimenter une balise.<br><br>
+          <strong>Commerce :</strong> les émeraudes servent de monnaie pour échanger
+          avec les villageois.<br><br>
+          <strong>Astuce :</strong> transforme tes émeraudes en blocs lorsque ton
+          inventaire manque de place. Tu peux ensuite les reconvertir en émeraudes.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="blocs">
       <div class="database-icon">🧱</div>
-      <span class="database-tag">BLOC</span>
+      <span class="database-tag">BLOC / CONSTRUCTION</span>
       <h2>Pierre</h2>
-      <p>Un matériau très courant dans le monde Minecraft.</p>
+      <p>Un matériau de construction très répandu, indispensable à de nombreuses recettes.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Elle peut être obtenue en minant de la pierre avec une pioche adaptée. Elle sert à de nombreuses constructions.</p>
+        <summary>Informations et astuces</summary>
+        <p>
+          <strong>Obtention :</strong> la pierre se trouve naturellement sous la surface.
+          Avec une pioche classique, elle donne généralement de la pierre taillée
+          (cobblestone). Toucher de soie permet de récupérer le bloc de pierre.<br><br>
+          <strong>Fabrication :</strong> faire cuire de la cobblestone dans un four
+          permet d'obtenir de la pierre.<br><br>
+          <strong>Utilité :</strong> fabriquer des outils, des fours, des blocs de pierre
+          taillée et de nombreux éléments de construction.<br><br>
+          <strong>Astuce :</strong> garde un stock de cobblestone et de pierre :
+          ces matériaux sont utilisés dans énormément de recettes.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="blocs">
       <div class="database-icon">🪵</div>
-      <span class="database-tag">BLOC</span>
+      <span class="database-tag">BLOC / BOIS</span>
       <h2>Bois de chêne</h2>
-      <p>Un matériau de base pour fabriquer et construire.</p>
+      <p>Une ressource de base qui permet de fabriquer des planches et de nombreux objets.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il est obtenu à partir des arbres de chêne. Il permet de fabriquer des planches et de nombreux objets.</p>
+        <summary>Informations et astuces</summary>
+        <p>
+          <strong>Obtention :</strong> couper un tronc de chêne avec une hache
+          permet de le récupérer rapidement. Il peut aussi être miné à la main.<br><br>
+          <strong>Fabrication :</strong> un tronc donne 4 planches de chêne.
+          Les planches servent ensuite à fabriquer des bâtons, des coffres,
+          des établis, des portes et bien d'autres objets.<br><br>
+          <strong>Utilité :</strong> construire une base, fabriquer des outils
+          de départ et créer du mobilier.<br><br>
+          <strong>Astuce :</strong> plante les pousses récupérées après avoir
+          coupé les feuilles pour renouveler ta réserve de bois.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="blocs">
       <div class="database-icon">🧊</div>
-      <span class="database-tag">BLOC</span>
+      <span class="database-tag">BLOC / GLACE</span>
       <h2>Glace</h2>
-      <p>Un bloc froid qui peut modifier les déplacements.</p>
+      <p>Un bloc glissant particulièrement intéressant pour les déplacements et les systèmes de transport.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>La glace permet notamment de créer des surfaces glissantes et des circuits de déplacement.</p>
+        <summary>Informations et astuces</summary>
+        <p>
+          <strong>Obtention :</strong> elle apparaît naturellement dans certains
+          biomes froids et zones gelées. Une pioche avec Toucher de soie est
+          nécessaire pour récupérer la glace normale.<br><br>
+          <strong>Particularité :</strong> les entités et les objets glissent
+          sur sa surface. La glace normale fond lorsqu'elle est exposée à
+          certaines sources de lumière ou à la chaleur.<br><br>
+          <strong>Utilité :</strong> construire des circuits de bateaux,
+          des pistes et des systèmes de transport rapides.<br><br>
+          <strong>Astuce :</strong> la glace compactée et la glace bleue
+          ne fondent pas comme la glace normale. Elles sont particulièrement
+          intéressantes pour les circuits de transport.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="blocs">
       <div class="database-icon">🔥</div>
-      <span class="database-tag">BLOC</span>
+      <span class="database-tag">BLOC / MINÉRAL</span>
       <h2>Obsidienne</h2>
-      <p>Un bloc résistant utilisé dans les constructions importantes.</p>
+      <p>Un bloc très résistant, essentiel pour accéder au Nether et construire des structures solides.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Elle est notamment utilisée pour fabriquer un portail du Nether. Il faut une pioche en diamant ou en netherite pour la récupérer.</p>
+        <summary>Informations et astuces</summary>
+        <p>
+          <strong>Obtention :</strong> elle se forme lorsque de la lave source
+          entre en contact avec de l'eau. Elle peut aussi être trouvée dans
+          certaines structures.<br><br>
+          <strong>Outil :</strong> une pioche en diamant ou en netherite
+          est nécessaire pour récupérer l'obsidienne.<br><br>
+          <strong>Utilité :</strong> construire les portails du Nether,
+          fabriquer un coffre de l'Ender et créer des structures résistantes.<br><br>
+          <strong>Astuce :</strong> un portail du Nether classique nécessite
+          au minimum 10 blocs d'obsidienne si tu utilises les coins facultatifs.
+          Prévois une pioche adaptée avant de partir miner.
+        </p>
       </details>
     </article>
 
@@ -288,56 +354,107 @@
 
     <article class="database-card" data-category="objets">
       <div class="database-icon">🧭</div>
-      <span class="database-tag">OBJET</span>
+      <span class="database-tag">OBJET / ORIENTATION</span>
       <h2>Boussole</h2>
-      <p>Un objet permettant de retrouver une direction.</p>
+      <p>Un outil de navigation qui permet de retrouver le point d'apparition initial du monde.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>La boussole classique indique la direction du point d'apparition initial du monde.</p>
+        <summary>Informations et astuces</summary>
+        <p>
+          <strong>Fabrication :</strong> 4 lingots de fer et 1 poudre de redstone.<br><br>
+          <strong>Fonctionnement :</strong> la boussole classique indique la direction
+          du point d'apparition initial du monde, et non nécessairement celle de ton lit.<br><br>
+          <strong>Utilité :</strong> retrouver une direction de référence lorsque
+          tu explores loin de ta base.<br><br>
+          <strong>Particularité :</strong> dans le Nether et l'End, elle peut tourner
+          de manière désordonnée si elle n'est pas liée à une magnétite.<br><br>
+          <strong>Astuce :</strong> associe une boussole à une magnétite pour
+          qu'elle indique l'emplacement de ce bloc.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="objets">
       <div class="database-icon">🗺️</div>
-      <span class="database-tag">OBJET</span>
+      <span class="database-tag">OBJET / EXPLORATION</span>
       <h2>Carte</h2>
-      <p>Un outil pour observer les zones explorées.</p>
+      <p>Un outil cartographique qui représente les terrains explorés et facilite l'orientation.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Elle représente une partie du monde et permet de mieux se repérer pendant une exploration.</p>
+        <summary>Informations et astuces</summary>
+        <p>
+          <strong>Fabrication :</strong> une carte vide peut être fabriquée avec
+          du papier. Une carte avec indicateur de position peut être obtenue
+          en ajoutant une boussole à la recette ou sur une table de cartographie.<br><br>
+          <strong>Fonctionnement :</strong> elle dessine les zones découvertes
+          et permet de visualiser ta position lorsqu'elle possède un indicateur.<br><br>
+          <strong>Utilité :</strong> cartographier une région, retrouver des lieux
+          et organiser l'exploration à plusieurs.<br><br>
+          <strong>Astuce :</strong> utilise une table de cartographie pour
+          agrandir une carte, la verrouiller ou en faire des copies.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="objets">
       <div class="database-icon">🪣</div>
-      <span class="database-tag">OBJET</span>
+      <span class="database-tag">OBJET / TRANSPORT</span>
       <h2>Seau</h2>
-      <p>Un objet permettant de transporter certains liquides.</p>
+      <p>Un outil polyvalent pour transporter des liquides et récupérer certaines créatures aquatiques.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il peut transporter de l'eau, de la lave et du lait selon son utilisation.</p>
+        <summary>Informations et astuces</summary>
+        <p>
+          <strong>Fabrication :</strong> 3 lingots de fer dans une table de fabrication.<br><br>
+          <strong>Utilisations :</strong> récupérer et déposer de l'eau ou de la lave,
+          transporter du lait en utilisant une vache ou une chèvre, et récupérer
+          certains poissons et créatures aquatiques.<br><br>
+          <strong>Survie :</strong> un seau d'eau peut servir à éteindre un feu,
+          descendre d'une grande hauteur ou créer une source d'eau infinie.<br><br>
+          <strong>Astuce :</strong> garde toujours un seau d'eau dans ton inventaire
+          lorsque tu explores les grottes. Il peut être très utile en cas de chute.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="objets">
       <div class="database-icon">🍎</div>
-      <span class="database-tag">OBJET</span>
+      <span class="database-tag">OBJET / NOURRITURE</span>
       <h2>Pomme dorée</h2>
-      <p>Un aliment spécial qui apporte des effets utiles.</p>
+      <p>Un aliment spécial qui apporte des effets temporaires utiles en combat et en exploration.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Elle restaure de la nourriture et donne notamment des effets d'absorption et de régénération.</p>
+        <summary>Informations et astuces</summary>
+        <p>
+          <strong>Fabrication :</strong> 1 pomme entourée de 8 lingots d'or.<br><br>
+          <strong>Effets :</strong> elle restaure une partie de la faim et donne
+          les effets Absorption et Régénération pendant une durée limitée.<br><br>
+          <strong>Utilité :</strong> améliorer tes chances de survie pendant
+          un combat difficile ou après avoir subi beaucoup de dégâts.<br><br>
+          <strong>À ne pas confondre :</strong> la pomme dorée enchantée est
+          un objet différent, beaucoup plus rare et non fabricable normalement.<br><br>
+          <strong>Astuce :</strong> conserve quelques pommes dorées pour les
+          combats importants plutôt que de les utiliser systématiquement.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="objets">
       <div class="database-icon">🪝</div>
-      <span class="database-tag">OBJET</span>
+      <span class="database-tag">OBJET / PÊCHE</span>
       <h2>Canne à pêche</h2>
-      <p>Un outil permettant de pêcher dans l'eau.</p>
+      <p>Un outil permettant de pêcher, mais aussi de récupérer différents objets grâce aux tables de butin.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Elle permet de récupérer des poissons et d'autres objets. Certains enchantements peuvent l'améliorer.</p>
+        <summary>Informations et astuces</summary>
+        <p>
+          <strong>Fabrication :</strong> 3 bâtons et 2 ficelles.<br><br>
+          <strong>Fonctionnement :</strong> lance le flotteur dans l'eau et attends
+          qu'une touche apparaisse. Récupère la ligne au bon moment pour obtenir
+          le poisson ou l'objet.<br><br>
+          <strong>Butin :</strong> poissons, objets divers et parfois trésors
+          selon les conditions de pêche.<br><br>
+          <strong>Enchantements utiles :</strong> Chance de la mer améliore
+          les chances d'obtenir des trésors, tandis que Appât réduit l'attente
+          entre les touches.<br><br>
+          <strong>Astuce :</strong> Solidité et Raccommodage permettent de
+          prolonger la durée d'utilisation de ta canne.
+        </p>
       </details>
     </article>
 
@@ -345,56 +462,114 @@
 
     <article class="database-card" data-category="mobs">
       <div class="database-icon">🧟</div>
-      <span class="database-tag">MOB HOSTILE</span>
+      <span class="database-tag">MOB HOSTILE / MORT-VIVANT</span>
       <h2>Zombie</h2>
-      <p>Une créature hostile qui apparaît notamment dans les zones sombres.</p>
+      <p>Un ennemi de mêlée qui apparaît dans l'obscurité et peut représenter un danger pour les débutants.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il attaque les joueurs à proximité et peut laisser tomber de la chair putréfiée.</p>
+        <summary>Comportement et astuces</summary>
+        <p>
+          <strong>Apparition :</strong> principalement dans les endroits sombres
+          lorsque les conditions d'apparition sont réunies.<br><br>
+          <strong>Comportement :</strong> il repère les joueurs à proximité
+          et avance vers eux pour attaquer au corps à corps. Certains zombies
+          peuvent apparaître avec des équipements.<br><br>
+          <strong>Butin :</strong> chair putréfiée, avec une possibilité d'obtenir
+          certains objets supplémentaires selon l'équipement du zombie.<br><br>
+          <strong>Particularité :</strong> les zombies classiques brûlent
+          au soleil lorsqu'ils ne sont pas protégés.<br><br>
+          <strong>Astuce :</strong> utilise un bouclier pour bloquer ses attaques
+          et éclaire les alentours de ta base pour limiter les apparitions.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="mobs">
       <div class="database-icon">💀</div>
-      <span class="database-tag">MOB HOSTILE</span>
+      <span class="database-tag">MOB HOSTILE / DISTANCE</span>
       <h2>Squelette</h2>
-      <p>Une créature qui attaque à distance avec un arc.</p>
+      <p>Un adversaire qui utilise un arc pour attaquer les joueurs à distance.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il laisse généralement tomber des os et parfois des flèches.</p>
+        <summary>Comportement et astuces</summary>
+        <p>
+          <strong>Apparition :</strong> il apparaît principalement dans les zones
+          sombres et certaines structures.<br><br>
+          <strong>Comportement :</strong> il garde ses distances et tire des flèches.
+          Il peut ajuster sa position pour conserver une ligne de tir.<br><br>
+          <strong>Butin :</strong> os et flèches, avec une possibilité d'obtenir
+          son arc ou des équipements supplémentaires.<br><br>
+          <strong>Particularité :</strong> il brûle généralement à la lumière
+          directe du soleil s'il n'est pas protégé.<br><br>
+          <strong>Astuce :</strong> approche-toi en utilisant un bouclier pour
+          bloquer ses flèches, puis attaque lorsqu'il recharge son tir.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="mobs">
       <div class="database-icon">🐉</div>
-      <span class="database-tag">BOSS</span>
+      <span class="database-tag">BOSS / END</span>
       <h2>Ender Dragon</h2>
-      <p>Le boss principal de la dimension de l'End.</p>
+      <p>Le boss emblématique de l'End, dont la défaite marque une étape majeure de la progression.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il protège l'île centrale de l'End. Le vaincre permet notamment d'accéder au portail de sortie.</p>
+        <summary>Comportement et astuces</summary>
+        <p>
+          <strong>Localisation :</strong> île centrale de la dimension de l'End.<br><br>
+          <strong>Mécanique :</strong> des cristaux de l'End situés sur les piliers
+          régénèrent sa vie. Il faut généralement les détruire pour faciliter
+          le combat.<br><br>
+          <strong>Attaques :</strong> il vole autour de l'île, charge les joueurs
+          et peut projeter des nuages de souffle du dragon.<br><br>
+          <strong>Récompenses :</strong> expérience, accès au portail de sortie
+          et possibilité de récupérer un œuf de dragon lors de la première victoire.<br><br>
+          <strong>Astuce :</strong> prépare une armure solide, un arc, des flèches,
+          de la nourriture, des blocs et des potions adaptées avant d'entrer dans l'End.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="mobs">
       <div class="database-icon">🐺</div>
-      <span class="database-tag">MOB PASSIF</span>
+      <span class="database-tag">MOB PASSIF / COMPAGNON</span>
       <h2>Loup</h2>
-      <p>Un animal qui peut devenir un compagnon du joueur.</p>
+      <p>Un animal qui peut être apprivoisé et accompagner le joueur dans ses aventures.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il peut être apprivoisé avec des os. Une fois apprivoisé, il peut accompagner son propriétaire.</p>
+        <summary>Comportement et astuces</summary>
+        <p>
+          <strong>Localisation :</strong> les loups apparaissent dans différents
+          biomes, selon les variantes et les conditions du monde.<br><br>
+          <strong>Apprivoisement :</strong> donne des os au loup. L'apprivoisement
+          n'est pas garanti à chaque os utilisé.<br><br>
+          <strong>Comportement :</strong> un loup apprivoisé suit son propriétaire
+          et peut attaquer certains ennemis qui le menacent.<br><br>
+          <strong>Soins :</strong> de la nourriture adaptée permet de restaurer
+          sa santé. Sa queue indique son état de santé.<br><br>
+          <strong>Astuce :</strong> utilise l'ordre assis pour le laisser à un endroit
+          pendant que tu pars explorer. L'armure de loup peut aussi améliorer
+          sa protection.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="mobs">
       <div class="database-icon">🧟‍♂️</div>
-      <span class="database-tag">MOB HOSTILE</span>
+      <span class="database-tag">MOB HOSTILE / EXPLOSIF</span>
       <h2>Creeper</h2>
-      <p>Une créature connue pour son explosion à proximité du joueur.</p>
+      <p>Un ennemi silencieux qui approche du joueur avant de déclencher une explosion.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il s'approche silencieusement et explose lorsqu'il arrive suffisamment près du joueur.</p>
+        <summary>Comportement et astuces</summary>
+        <p>
+          <strong>Apparition :</strong> il apparaît dans les zones sombres
+          lorsque les conditions d'apparition sont réunies.<br><br>
+          <strong>Comportement :</strong> il s'approche du joueur et déclenche
+          une explosion lorsqu'il arrive suffisamment près. Il s'arrête si
+          le joueur s'éloigne assez rapidement.<br><br>
+          <strong>Butin :</strong> poudre à canon. Un squelette qui tue un creeper
+          peut permettre d'obtenir un disque de musique.<br><br>
+          <strong>Particularité :</strong> la foudre peut transformer un creeper
+          en creeper chargé, dont l'explosion est plus puissante.<br><br>
+          <strong>Astuce :</strong> les chats et les ocelots effraient les creepers.
+          En garder près de ta base peut aider à protéger certaines zones.
+        </p>
       </details>
     </article>
 
@@ -402,56 +577,106 @@
 
     <article class="database-card" data-category="enchantements">
       <div class="database-icon">⚔️</div>
-      <span class="database-tag">ENCHANTEMENT</span>
+      <span class="database-tag">ENCHANTEMENT / COMBAT</span>
       <h2>Tranchant</h2>
-      <p>Augmente les dégâts infligés avec une épée.</p>
+      <p>Augmente les dégâts infligés par une arme de mêlée contre différentes créatures.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il améliore les dégâts de l'arme contre différentes créatures.</p>
+        <summary>Fonctionnement et conseils</summary>
+        <p>
+          <strong>Équipement :</strong> principalement les épées et les haches
+          compatibles avec l'enchantement.<br><br>
+          <strong>Niveaux :</strong> de Tranchant I à Tranchant V.<br><br>
+          <strong>Effet :</strong> augmente les dégâts infligés aux ennemis.
+          Plus le niveau est élevé, plus le bonus est important.<br><br>
+          <strong>Obtention :</strong> table d'enchantement, livres enchantés,
+          enclume ou certains échanges avec les villageois.<br><br>
+          <strong>Astuce :</strong> Tranchant est un excellent choix polyvalent
+          si tu utilises une arme contre plusieurs types d'ennemis.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="enchantements">
       <div class="database-icon">🛡️</div>
-      <span class="database-tag">ENCHANTEMENT</span>
+      <span class="database-tag">ENCHANTEMENT / DÉFENSE</span>
       <h2>Protection</h2>
-      <p>Réduit une partie des dégâts reçus.</p>
+      <p>Réduit une partie des dégâts reçus lorsque l'enchantement est appliqué sur une armure compatible.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il peut être appliqué aux pièces d'armure compatibles.</p>
+        <summary>Fonctionnement et conseils</summary>
+        <p>
+          <strong>Équipement :</strong> casque, plastron, jambières et bottes.<br><br>
+          <strong>Niveaux :</strong> Protection I à Protection IV.<br><br>
+          <strong>Effet :</strong> réduit plusieurs types de dégâts, ce qui en fait
+          un enchantement polyvalent pour la survie et le combat.<br><br>
+          <strong>Compatibilité :</strong> les protections spécialisées comme
+          Protection contre le feu ou Protection contre les explosions
+          ne se combinent normalement pas avec Protection sur la même pièce.<br><br>
+          <strong>Astuce :</strong> une armure avec Protection IV sur plusieurs
+          pièces offre une défense polyvalente très intéressante.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="enchantements">
       <div class="database-icon">⛏️</div>
-      <span class="database-tag">ENCHANTEMENT</span>
+      <span class="database-tag">ENCHANTEMENT / MINAGE</span>
       <h2>Efficacité</h2>
-      <p>Permet de casser certains blocs plus rapidement.</p>
+      <p>Augmente la vitesse de minage des outils et permet de récupérer des ressources plus rapidement.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il améliore la vitesse de minage des outils compatibles.</p>
+        <summary>Fonctionnement et conseils</summary>
+        <p>
+          <strong>Équipement :</strong> pioche, hache, pelle et houe.<br><br>
+          <strong>Niveaux :</strong> Efficacité I à Efficacité V.<br><br>
+          <strong>Effet :</strong> augmente la vitesse à laquelle l'outil casse
+          les blocs compatibles.<br><br>
+          <strong>Combinaisons :</strong> Hâte, obtenue notamment grâce à une balise,
+          améliore encore la vitesse de minage.<br><br>
+          <strong>Astuce :</strong> combine Efficacité V avec une pioche en netherite
+          et Hâte pour miner très rapidement les blocs adaptés.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="enchantements">
       <div class="database-icon">✨</div>
-      <span class="database-tag">ENCHANTEMENT</span>
+      <span class="database-tag">ENCHANTEMENT / DURABILITÉ</span>
       <h2>Solidité</h2>
-      <p>Permet de réduire la consommation de durabilité.</p>
+      <p>Réduit la fréquence à laquelle un objet perd de la durabilité pendant son utilisation.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il donne une chance à l'objet de ne pas perdre de durabilité lorsqu'il est utilisé.</p>
+        <summary>Fonctionnement et conseils</summary>
+        <p>
+          <strong>Équipement :</strong> de nombreux outils, armes et pièces
+          d'armure compatibles.<br><br>
+          <strong>Niveaux :</strong> Solidité I à Solidité III.<br><br>
+          <strong>Effet :</strong> donne une chance de ne pas consommer de durabilité
+          lors de l'utilisation de l'objet.<br><br>
+          <strong>Intérêt :</strong> permet de conserver plus longtemps un équipement
+          coûteux à fabriquer ou difficile à remplacer.<br><br>
+          <strong>Astuce :</strong> combine Solidité III avec Raccommodage pour
+          prolonger considérablement la durée de vie de ton équipement.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="enchantements">
       <div class="database-icon">💚</div>
-      <span class="database-tag">ENCHANTEMENT</span>
+      <span class="database-tag">ENCHANTEMENT / RÉPARATION</span>
       <h2>Raccommodage</h2>
-      <p>Utilise l'expérience pour réparer un objet compatible.</p>
+      <p>Utilise les orbes d'expérience pour réparer automatiquement l'objet enchanté.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Une partie de l'expérience récupérée sert à réparer l'objet enchanté.</p>
+        <summary>Fonctionnement et conseils</summary>
+        <p>
+          <strong>Équipement :</strong> outils, armes et armures compatibles.<br><br>
+          <strong>Effet :</strong> lorsque tu récupères de l'expérience,
+          les orbes peuvent réparer un objet équipé ou tenu qui possède
+          Raccommodage, au lieu de remplir uniquement ta barre d'expérience.<br><br>
+          <strong>Obtention :</strong> livre enchanté, notamment grâce aux échanges
+          avec certains villageois bibliothécaires ou à certains butins.<br><br>
+          <strong>Particularité :</strong> Raccommodage est incompatible avec
+          l'enchantement Infinité sur un arc.<br><br>
+          <strong>Astuce :</strong> une ferme à expérience peut permettre de
+          réparer régulièrement ton équipement enchanté.
+        </p>
       </details>
     </article>
 
@@ -459,56 +684,115 @@
 
     <article class="database-card" data-category="equipements">
       <div class="database-icon">💎</div>
-      <span class="database-tag">ÉQUIPEMENT</span>
+      <span class="database-tag">ÉQUIPEMENT / ARMURE</span>
       <h2>Armure en diamant</h2>
-      <p>Une armure offrant une protection importante.</p>
+      <p>Une armure très résistante qui protège efficacement contre les dégâts reçus.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Elle est fabriquée avec des diamants et comporte quatre pièces : casque, plastron, jambières et bottes.</p>
+        <summary>Caractéristiques et conseils</summary>
+        <p>
+          <strong>Fabrication :</strong> 24 diamants pour fabriquer les quatre pièces :
+          casque, plastron, jambières et bottes.<br><br>
+          <strong>Protection :</strong> elle offre une excellente défense et une
+          bonne durabilité pour progresser dans les dimensions dangereuses.<br><br>
+          <strong>Amélioration :</strong> chaque pièce peut être enchantée avec
+          Protection, Solidité et Raccommodage, entre autres enchantements compatibles.<br><br>
+          <strong>Netherite :</strong> l'armure en diamant peut être améliorée
+          sur une table de forge avec un lingot de netherite et le modèle
+          de forge d'amélioration correspondant.<br><br>
+          <strong>Astuce :</strong> protège d'abord ton plastron et tes jambières :
+          ils apportent une grande partie de la protection totale.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="equipements">
       <div class="database-icon">⚔️</div>
-      <span class="database-tag">ÉQUIPEMENT</span>
+      <span class="database-tag">ÉQUIPEMENT / ARME</span>
       <h2>Épée en netherite</h2>
-      <p>Une arme puissante fabriquée à partir d'une épée en diamant améliorée.</p>
+      <p>Une arme de mêlée puissante, améliorée à partir d'une épée en diamant.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Elle nécessite une épée en diamant et un lingot de netherite avec le modèle de forge d'amélioration correspondant.</p>
+        <summary>Caractéristiques et conseils</summary>
+        <p>
+          <strong>Fabrication :</strong> améliore une épée en diamant sur une table
+          de forge avec un lingot de netherite et un modèle de forge d'amélioration.<br><br>
+          <strong>Avantages :</strong> elle inflige davantage de dégâts qu'une
+          épée en diamant et possède une meilleure durabilité.<br><br>
+          <strong>Enchantements utiles :</strong> Tranchant, Solidité, Raccommodage,
+          Butin et Recul selon ton style de jeu.<br><br>
+          <strong>Particularité :</strong> les objets en netherite ne brûlent pas
+          dans la lave, même s'ils peuvent toujours être perdus dans certaines situations.<br><br>
+          <strong>Astuce :</strong> Tranchant V et Butin III forment une combinaison
+          intéressante pour combattre et récupérer davantage de butin.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="equipements">
       <div class="database-icon">🏹</div>
-      <span class="database-tag">ÉQUIPEMENT</span>
+      <span class="database-tag">ÉQUIPEMENT / DISTANCE</span>
       <h2>Arc</h2>
-      <p>Une arme permettant d'attaquer à distance.</p>
+      <p>Une arme à distance permettant d'attaquer les ennemis sans devoir s'approcher.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il utilise des flèches et peut recevoir plusieurs enchantements utiles.</p>
+        <summary>Caractéristiques et conseils</summary>
+        <p>
+          <strong>Fabrication :</strong> 3 bâtons et 3 ficelles.<br><br>
+          <strong>Fonctionnement :</strong> maintiens le bouton d'utilisation pour
+          tendre l'arc. Plus tu le charges, plus le tir est puissant.<br><br>
+          <strong>Munitions :</strong> il utilise des flèches classiques et peut
+          également tirer certaines flèches à effet.<br><br>
+          <strong>Enchantements utiles :</strong> Puissance augmente les dégâts,
+          Flamme met le feu aux cibles et Solidité améliore sa durée d'utilisation.
+          Infinité permet de tirer sans consommer les flèches classiques,
+          si tu en as au moins une dans ton inventaire.<br><br>
+          <strong>Astuce :</strong> prends le temps de charger ton tir avant
+          de viser une cible éloignée.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="equipements">
       <div class="database-icon">🪽</div>
-      <span class="database-tag">ÉQUIPEMENT</span>
+      <span class="database-tag">ÉQUIPEMENT / DÉPLACEMENT</span>
       <h2>Élytres</h2>
-      <p>Un équipement permettant de planer dans les airs.</p>
+      <p>Un équipement rare qui permet de planer et de parcourir de longues distances dans les airs.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Les élytres se trouvent dans les cités de l'End et peuvent être utilisées avec des fusées pour prendre de la vitesse.</p>
+        <summary>Caractéristiques et conseils</summary>
+        <p>
+          <strong>Obtention :</strong> dans les navires de l'End, situés dans
+          certaines cités de l'End.<br><br>
+          <strong>Fonctionnement :</strong> équipe-les dans l'emplacement du plastron,
+          saute depuis une hauteur et active le vol plané.<br><br>
+          <strong>Propulsion :</strong> les fusées de feu d'artifice permettent
+          d'accélérer et de prolonger le déplacement en vol.<br><br>
+          <strong>Durabilité :</strong> elles perdent de la durabilité pendant
+          leur utilisation. Solidité et Raccommodage sont particulièrement utiles.<br><br>
+          <strong>Astuce :</strong> emporte toujours plusieurs fusées et garde
+          un œil sur la durabilité de tes élytres avant un long trajet.
+        </p>
       </details>
     </article>
 
     <article class="database-card" data-category="equipements">
       <div class="database-icon">🔱</div>
-      <span class="database-tag">ÉQUIPEMENT</span>
+      <span class="database-tag">ÉQUIPEMENT / ARME</span>
       <h2>Trident</h2>
-      <p>Une arme utilisable au corps à corps ou à distance.</p>
+      <p>Une arme rare qui peut être utilisée au corps à corps ou lancée sur les ennemis.</p>
       <details>
-        <summary>En savoir plus</summary>
-        <p>Il peut recevoir des enchantements spécifiques comme Loyauté, Impulsion ou Canalisation.</p>
+        <summary>Caractéristiques et conseils</summary>
+        <p>
+          <strong>Obtention :</strong> certains noyés apparaissent avec un trident
+          et peuvent le laisser tomber lorsqu'ils sont vaincus.<br><br>
+          <strong>Utilisation :</strong> il peut infliger des dégâts au corps à corps
+          ou être lancé pour attaquer à distance.<br><br>
+          <strong>Enchantements :</strong> Loyauté fait revenir le trident après
+          son lancer. Impulsion permet de se propulser dans l'eau ou sous la pluie.
+          Canalisation permet de faire tomber la foudre sur une cible dans
+          certaines conditions orageuses.<br><br>
+          <strong>Compatibilité :</strong> Impulsion ne peut pas être combinée
+          avec Loyauté ou Canalisation.<br><br>
+          <strong>Astuce :</strong> Impulsion est particulièrement intéressante
+          pour se déplacer rapidement sous la pluie ou dans l'eau.
+        </p>
       </details>
     </article>
 
@@ -529,11 +813,13 @@
 <footer class="footer">
   <a class="logo" href="index.html">CRAFT<span>ZONE</span></a>
   <p>Guides et astuces pour Minecraft Bedrock.</p>
+
   <div class="footer-links">
     <a href="index.html">Accueil</a>
     <a href="index.html#guides">Guides</a>
     <a href="database.html">Base de données</a>
   </div>
+
   <p class="copyright">
     © <span id="year"></span> CraftZone.
     Site indépendant non affilié à Mojang ou Microsoft.
@@ -554,12 +840,15 @@
 
     cards.forEach(card => {
       const text = card.textContent.toLowerCase();
+
       const matchesText = text.includes(query);
+
       const matchesCategory =
         activeCategory === "all" ||
         card.dataset.category === activeCategory;
 
       const visible = matchesText && matchesCategory;
+
       card.hidden = !visible;
 
       if (visible) count++;
